@@ -1,0 +1,805 @@
+{
+ "maj": "2026-12-22",
+ "debut": "2026-12-22",
+ "items": [
+  {
+   "id": "k1747590452",
+   "titre": "Studio rénové, Vieil Ottawa-Est",
+   "prix": 1300,
+   "inclus": "tout, avec internet",
+   "toutInclus": true,
+   "meuble": true,
+   "dispo": "1er janvier ou avant",
+   "quartier": "Rue résidentielle calme. Épiceries à pied, bus à 2 rues. Criminalité du secteur : moyenne.",
+   "sc": [
+    7,
+    7.5,
+    6,
+    8,
+    8.5
+   ],
+   "avis": "À visiter en premier : le meilleur équilibre entre calme, commerces, transports et prix.",
+   "details": [
+    {
+     "l": "Surface",
+     "v": "285 pi² (26 m²), sous-sol rénové et lumineux"
+    },
+    {
+     "l": "Bail",
+     "v": "Un an, ou au mois"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Kitchenette : petit frigo, micro-ondes, plaque à deux feux, grand four grille-pain, congélateur partagé"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Privée, avec douche"
+    },
+    {
+     "l": "Laverie",
+     "v": "Dans la maison, partagée, incluse"
+    },
+    {
+     "l": "Entrée",
+     "v": "Semi-privée, sur le côté de la maison"
+    },
+    {
+     "l": "À pied",
+     "v": "7 sur 10 : courses souvent possibles à pied"
+    },
+    {
+     "l": "Transports",
+     "v": "8 sur 10 : ligne fréquente à proximité"
+    },
+    {
+     "l": "Repères",
+     "v": "Université Saint-Paul à 2 rues, Université d'Ottawa à 2 km"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Propriétaire, noté 5 sur 5 (9 avis)"
+    },
+    {
+     "l": "Publiée",
+     "v": "Vers le 17 décembre"
+    }
+   ],
+   "plus": [
+    "Tout est compris, aucune facture en plus",
+    "Location au mois possible, pratique pour commencer",
+    "Cour partagée"
+   ],
+   "moins": [
+    "Sous-sol",
+    "Enfants dans la maison, un peu de bruit",
+    "Les propriétaires passent par l'escalier d'entrée",
+    "Pas de stationnement"
+   ],
+   "ask": [
+    "Photos des nouveaux meubles : ils sont en cours de remplacement",
+    "La porte du studio ferme-t-elle à clé ?"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/bright-furnished-basement-studio-in-central-location-inclusive/1747590452",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "k1745579311",
+   "titre": "Studio avec balcon, Kitchissippi",
+   "prix": 1339,
+   "inclus": "eau ; électricité en plus, 150 à 250 $ par mois en hiver",
+   "toutInclus": false,
+   "meuble": true,
+   "dispo": "1er janvier",
+   "quartier": "Près du centre et des bureaux du gouvernement, train léger à 10 minutes à pied. Criminalité du secteur : moyenne.",
+   "sc": [
+    7.5,
+    8,
+    7,
+    6,
+    6.5
+   ],
+   "avis": "À visiter : immeuble surveillé et très bien relié, mais comptez environ 1 500 à 1 600 $ en hiver.",
+   "details": [
+    {
+     "l": "Surface",
+     "v": "375 pi² (35 m²), balcon privé"
+    },
+    {
+     "l": "Bail",
+     "v": "Sous-location ou reprise de bail jusqu'au 30 septembre 2027"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Complète"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Complète, privée"
+    },
+    {
+     "l": "Laverie",
+     "v": "Dans l'immeuble"
+    },
+    {
+     "l": "Immeuble",
+     "v": "Sécurité 24 h, ascenseur, gym, salle commune, rangement"
+    },
+    {
+     "l": "À pied",
+     "v": "7 sur 10"
+    },
+    {
+     "l": "Transports",
+     "v": "9 sur 10, station Tunney's Pasture à environ 10 minutes"
+    },
+    {
+     "l": "Stationnement",
+     "v": "Intérieur, 120 $ par mois"
+    },
+    {
+     "l": "Animaux",
+     "v": "Acceptés"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Locataire actuel, sur Kijiji depuis 2014"
+    },
+    {
+     "l": "Publiée",
+     "v": "Avant la fin novembre"
+    }
+   ],
+   "plus": [
+    "Immeuble avec sécurité 24 h",
+    "Meilleure desserte en transports de la liste",
+    "Vraie cuisine et balcon"
+   ],
+   "moins": [
+    "Facture d'électricité élevée en hiver",
+    "Fumer est permis selon la fiche",
+    "Annonce ancienne"
+   ],
+   "ask": [
+    "Quels meubles restent dans le studio ?",
+    "Le gestionnaire accepte-t-il la reprise du bail ?",
+    "Le chauffage est-il électrique ?"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/studio-1-bath-apartment/1745579311",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "k1744996935",
+   "titre": "Grand studio rénové, Alta Vista",
+   "prix": 1465,
+   "inclus": "charges et stationnement, sans internet",
+   "toutInclus": true,
+   "meuble": true,
+   "dispo": "Depuis le 1er décembre",
+   "quartier": "Secteur résidentiel calme, bus à quelques portes, hôpitaux à pied. Criminalité du secteur : moyenne.",
+   "sc": [
+    7,
+    6.5,
+    7.5,
+    6.5,
+    8
+   ],
+   "avis": "À visiter : le plus grand de la liste, calme et bien équipé.",
+   "details": [
+    {
+     "l": "Surface",
+     "v": "650 pi² (60 m²), sous-sol"
+    },
+    {
+     "l": "Bail",
+     "v": "Un an"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Neuve, avec lave-vaisselle"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Une, privée"
+    },
+    {
+     "l": "Laverie",
+     "v": "Réservée au logement"
+    },
+    {
+     "l": "À pied",
+     "v": "6 sur 10"
+    },
+    {
+     "l": "Transports",
+     "v": "7 sur 10"
+    },
+    {
+     "l": "Stationnement",
+     "v": "Une place comprise"
+    },
+    {
+     "l": "Animaux",
+     "v": "Refusés"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Propriétaire, noté 5 sur 5 (4 avis), sur Kijiji depuis 2008"
+    },
+    {
+     "l": "Publiée",
+     "v": "Vers le 19 décembre"
+    }
+   ],
+   "plus": [
+    "Beaucoup d'espace",
+    "Laveuse-sécheuse et lave-vaisselle",
+    "Près de l'Hôpital général et du CHEO"
+   ],
+   "moins": [
+    "Sous-sol",
+    "Matelas une place à apporter",
+    "Internet à payer en plus"
+   ],
+   "ask": [
+    "L'entrée est-elle privée ?",
+    "Peut-on mettre un lit plus grand ?"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/beautiful-bachelor-in-alta-vista-utilities-parking-furnished/1744996935",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "k1747641582",
+   "titre": "ALMA, 256, rue Rideau",
+   "prix": 1450,
+   "inclus": "tout, avec internet",
+   "toutInclus": true,
+   "meuble": true,
+   "dispo": "15 janvier",
+   "quartier": "Train léger, épiceries et université à pied. Criminalité du secteur : élevée.",
+   "sc": [
+    4,
+    8.5,
+    8.5,
+    7,
+    7
+   ],
+   "avis": "Le plus pratique, dans un immeuble avec concierge, mais le quartier est animé et moins sûr : à voir le soir.",
+   "details": [
+    {
+     "l": "Surface",
+     "v": "315 pi² (29 m²)"
+    },
+    {
+     "l": "Bail",
+     "v": "Sous-location jusqu'au 26 août 2027, approuvée par l'immeuble selon l'annonce"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Privée, avec lave-vaisselle"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Privée"
+    },
+    {
+     "l": "Laverie",
+     "v": "Dans le studio"
+    },
+    {
+     "l": "Immeuble",
+     "v": "Concierge, gym, sauna, salles d'étude, ascenseur"
+    },
+    {
+     "l": "À pied",
+     "v": "9 sur 10"
+    },
+    {
+     "l": "Transports",
+     "v": "8 sur 10, station Rideau à quelques pas"
+    },
+    {
+     "l": "Stationnement",
+     "v": "Non compris"
+    },
+    {
+     "l": "Animaux",
+     "v": "Acceptés"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Locataire actuel, visite vidéo possible"
+    },
+    {
+     "l": "Publiée",
+     "v": "Vers le 19 décembre"
+    }
+   ],
+   "plus": [
+    "Aucun loyer avant le 1er février",
+    "Tout est compris et privé",
+    "Visite vidéo possible"
+   ],
+   "moins": [
+    "Secteur parmi les plus touchés par la criminalité",
+    "Il faudra déménager fin août",
+    "Pas de stationnement"
+   ],
+   "ask": [
+    "Demander l'accord écrit de l'immeuble pour la sous-location",
+    "Peut-on renouveler après août ?"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/furnished-studio-near-uottawa-all-in-rest-of-january-free/1747641582",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "k1747559130",
+   "titre": "Studio près de l'université, Vieil Ottawa-Est",
+   "prix": 1200,
+   "inclus": "tout, avec internet",
+   "toutInclus": true,
+   "meuble": true,
+   "dispo": "1er février",
+   "quartier": "Rue calme, près du canal, des commerces et de l'université. Criminalité du secteur : moyenne.",
+   "sc": [
+    7,
+    7.5,
+    4.5,
+    9,
+    5
+   ],
+   "avis": "À vérifier avant de se déplacer : très bon prix, mais l'annonce n'est pas claire.",
+   "details": [
+    {
+     "l": "Surface",
+     "v": "550 pi² (51 m²) selon la fiche"
+    },
+    {
+     "l": "Bail",
+     "v": "Un an"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Frigo, micro-ondes et friteuse à air ; pas de cuisinière mentionnée"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Douche, lavabo, toilette"
+    },
+    {
+     "l": "Laverie",
+     "v": "Non mentionnée"
+    },
+    {
+     "l": "À pied",
+     "v": "7 sur 10"
+    },
+    {
+     "l": "Transports",
+     "v": "8 sur 10"
+    },
+    {
+     "l": "Animaux",
+     "v": "Refusés"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Notée 5 sur 5 (11 avis), 104 annonces en ligne"
+    },
+    {
+     "l": "Publiée",
+     "v": "Vers le 16 décembre"
+    }
+   ],
+   "plus": [
+    "Bon prix, tout compris",
+    "Très bon emplacement",
+    "Petite cour"
+   ],
+   "moins": [
+    "Prix donné « par chambre »",
+    "Peu de photos",
+    "Vise surtout les étudiants"
+   ],
+   "ask": [
+    "Le studio est-il entièrement privé ?",
+    "Avec qui partage-t-on la maison ?",
+    "Y a-t-il une laverie ?"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/calling-students-bachelor-apt-walk-2-ottawau-1200-all-inclusive/1747559130",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "k1747610455",
+   "titre": "Studio en sous-sol, Barrhaven",
+   "prix": 1175,
+   "inclus": "chauffage, eau, électricité et internet",
+   "toutInclus": true,
+   "meuble": true,
+   "dispo": "1er janvier",
+   "quartier": "Banlieue très calme, loin du centre. Criminalité du secteur : faible.",
+   "sc": [
+    9,
+    3.5,
+    5,
+    9,
+    7
+   ],
+   "avis": "Le plus sûr et le moins cher, mais peu pratique sans voiture.",
+   "details": [
+    {
+     "l": "Surface",
+     "v": "1 000 pi² selon la fiche, à vérifier"
+    },
+    {
+     "l": "Bail",
+     "v": "Un an"
+    },
+    {
+     "l": "Meubles",
+     "v": "Lit double, bureau, chaise"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Kitchenette séparée : plaque à induction, petit frigo, micro-ondes"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Complète, séparée"
+    },
+    {
+     "l": "Laverie",
+     "v": "Oui, selon la fiche"
+    },
+    {
+     "l": "Entrée",
+     "v": "Commune, maison en rangée"
+    },
+    {
+     "l": "À pied",
+     "v": "3 sur 10 : peu de commerces à pied"
+    },
+    {
+     "l": "Transports",
+     "v": "4 sur 10"
+    },
+    {
+     "l": "Animaux",
+     "v": "Refusés"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Propriétaire, sur Kijiji depuis 2013"
+    },
+    {
+     "l": "Publiée",
+     "v": "Vers le 18 décembre"
+    }
+   ],
+   "plus": [
+    "Loyer bas, tout compris",
+    "Secteur parmi les plus sûrs d'Ottawa",
+    "Une seule personne dans le studio",
+    "Annonce réservée aux femmes"
+   ],
+   "moins": [
+    "Sous-sol et entrée commune",
+    "Longs trajets vers le centre"
+   ],
+   "ask": [
+    "Qui habite dans la maison ?",
+    "Combien de temps en bus jusqu'au centre ?"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/basement-studio-unit-for-rent/1747610455",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "k1747535966",
+   "titre": "LUXO, avenue Cummings (Cyrville)",
+   "prix": 1542,
+   "inclus": "chauffage, eau, électricité selon la fiche, internet",
+   "toutInclus": true,
+   "meuble": true,
+   "dispo": "Tout de suite, dès 3 mois",
+   "quartier": "À quelques pas du train léger, peu de commerces à pied. Criminalité du secteur : moyenne.",
+   "sc": [
+    6.5,
+    4.5,
+    8.5,
+    6,
+    8.5
+   ],
+   "avis": "Très bon pour les premiers mois : arrivée simple, immeuble géré, train léger à la porte.",
+   "details": [
+    {
+     "l": "Surface",
+     "v": "354 à 556 pi² (33 à 52 m²)"
+    },
+    {
+     "l": "Bail",
+     "v": "Dès 3 mois"
+    },
+    {
+     "l": "Meubles",
+     "v": "Lit, bureau, table, fauteuil, télé, meubles de balcon"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Complète, avec lave-vaisselle"
+    },
+    {
+     "l": "Laverie",
+     "v": "Dans le studio"
+    },
+    {
+     "l": "Immeuble",
+     "v": "Piscine intérieure, gym, yoga, salon, ascenseur"
+    },
+    {
+     "l": "À pied",
+     "v": "2 sur 10"
+    },
+    {
+     "l": "Transports",
+     "v": "7 sur 10, station Cyrville"
+    },
+    {
+     "l": "Animaux",
+     "v": "Refusés"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Société de location LUXO"
+    },
+    {
+     "l": "Publiée",
+     "v": "Vers le 16 décembre"
+    }
+   ],
+   "plus": [
+    "Prêt à habiter, tout est privé",
+    "Courte durée possible",
+    "Annonce en français et en anglais"
+   ],
+   "moins": [
+    "Prix de départ : le studio libre peut coûter plus",
+    "Peu de magasins à pied"
+   ],
+   "ask": [
+    "Prix exact pour 3, 6 et 12 mois",
+    "Confirmer que l'électricité est comprise"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/luxo-studios-meubles-a-ottawa/1747535966",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "k1747670094",
+   "titre": "350, rue MacKay (New Edinburgh)",
+   "prix": 1500,
+   "inclus": "charges comprises, internet à vérifier",
+   "toutInclus": true,
+   "meuble": true,
+   "dispo": "Tout de suite",
+   "quartier": "Quartier recherché et calme, près de l'avenue Beechwood. Criminalité du secteur : moyenne.",
+   "sc": [
+    7,
+    4.5,
+    7.5,
+    6,
+    8
+   ],
+   "avis": "À visiter pour le quartier et l'entrée privée ; demander plus de détails à l'agence.",
+   "details": [
+    {
+     "l": "Surface",
+     "v": "Non indiquée"
+    },
+    {
+     "l": "Bail",
+     "v": "À demander"
+    },
+    {
+     "l": "Logement",
+     "v": "Rénové, hauts plafonds, électroménagers neufs, meubles compacts"
+    },
+    {
+     "l": "Entrée",
+     "v": "Privée"
+    },
+    {
+     "l": "À pied",
+     "v": "4 sur 10"
+    },
+    {
+     "l": "Transports",
+     "v": "5 sur 10"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Agence RE/MAX Hallmark, annonce MLS X14263882"
+    },
+    {
+     "l": "Publiée",
+     "v": "Vers le 19 décembre"
+    }
+   ],
+   "plus": [
+    "Entrée privée",
+    "Agence immobilière",
+    "Un deuxième studio au même prix dans l'immeuble"
+   ],
+   "moins": [
+    "Peu de détails",
+    "Moins de commerces et de bus qu'au centre"
+   ],
+   "ask": [
+    "Surface, durée du bail, laverie",
+    "Internet compris ?"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/2b-350-mackay-street-ottawa-ontario/1747670094",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "k1746976231",
+   "titre": "Studio moderne, Findlay Creek",
+   "prix": 1375,
+   "inclus": "chauffage, eau, électricité, laverie ; internet selon la fiche",
+   "toutInclus": true,
+   "meuble": true,
+   "dispo": "9 janvier",
+   "quartier": "Banlieue neuve et très calme, loin du centre. Criminalité du secteur : faible.",
+   "sc": [
+    9,
+    3,
+    6,
+    7,
+    6.5
+   ],
+   "avis": "Sûr et moderne, mais à réserver à un travail dans le sud de la ville ou avec une voiture.",
+   "details": [
+    {
+     "l": "Surface",
+     "v": "750 pi² (70 m²) selon la fiche, sous-sol"
+    },
+    {
+     "l": "Bail",
+     "v": "Un an"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Kitchenette"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Privée"
+    },
+    {
+     "l": "Rangement",
+     "v": "Grand placard"
+    },
+    {
+     "l": "Laverie",
+     "v": "Dans la maison"
+    },
+    {
+     "l": "À pied",
+     "v": "2 sur 10, alors que l'annonce dit « à distance de marche »"
+    },
+    {
+     "l": "Transports",
+     "v": "4 sur 10"
+    },
+    {
+     "l": "Stationnement",
+     "v": "Une place"
+    },
+    {
+     "l": "Animaux",
+     "v": "Refusés"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Propriétaire, sur Kijiji depuis 2014"
+    },
+    {
+     "l": "Publiée",
+     "v": "Vers le 8 décembre"
+    }
+   ],
+   "plus": [
+    "Maison neuve",
+    "Secteur parmi les plus sûrs",
+    "Tout compris"
+   ],
+   "moins": [
+    "Loin du centre",
+    "Très peu de commerces à pied"
+   ],
+   "ask": [
+    "Quels meubles sont fournis ?",
+    "L'entrée est-elle privée ?"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/all-inclusive-bachelor-unit-in-findlay-creek-utilities/1746976231",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "k1747310926",
+   "titre": "Rue Preston (Petite Italie)",
+   "prix": 1575,
+   "inclus": "chauffage, eau et électricité, sans internet",
+   "toutInclus": true,
+   "meuble": true,
+   "dispo": "1er janvier",
+   "quartier": "Restaurants, commerces et transports à pied, près du lac Dow. Criminalité du secteur : élevée.",
+   "sc": [
+    3,
+    8.5,
+    7.5,
+    5,
+    6.5
+   ],
+   "avis": "Agréable et central, mais cher et dans un secteur moins sûr sur le papier.",
+   "details": [
+    {
+     "l": "Surface",
+     "v": "356 pi² (33 m²)"
+    },
+    {
+     "l": "Bail",
+     "v": "Reprise de bail jusqu'au 31 juillet 2027"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Privée, four et cuisinière"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Privée"
+    },
+    {
+     "l": "Laverie",
+     "v": "Aucune sur place"
+    },
+    {
+     "l": "Extérieur",
+     "v": "Accès à la cour"
+    },
+    {
+     "l": "À pied",
+     "v": "9 sur 10"
+    },
+    {
+     "l": "Transports",
+     "v": "8 sur 10"
+    },
+    {
+     "l": "Animaux",
+     "v": "Acceptés"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Locataire actuel"
+    },
+    {
+     "l": "Publiée",
+     "v": "Vers le 15 décembre"
+    }
+   ],
+   "plus": [
+    "Entièrement privé",
+    "Tout à pied"
+   ],
+   "moins": [
+    "Le plus cher de la liste",
+    "Pas de laverie",
+    "Internet en plus"
+   ],
+   "ask": [
+    "Accord écrit du propriétaire pour la reprise du bail",
+    "Où est la laverie la plus proche ?"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/furnished-studio-in-little-italy-lease-takeover/1747310926",
+   "vu": "2026-12-22"
+  }
+ ]
+}

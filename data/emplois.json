@@ -1,0 +1,639 @@
+{
+ "maj": "2026-12-22",
+ "debut": "2026-12-22",
+ "items": [
+  {
+   "id": "v-maison-amitie",
+   "type": "benevolat",
+   "titre": "Administratrice au conseil d'administration",
+   "org": "Maison d'amitié",
+   "salaire": "Bénévole, 2 places",
+   "lieu": "Ottawa, secteur est",
+   "limite": "2027-08-31",
+   "sc": [
+    8,
+    9.5,
+    8.5,
+    6.5
+   ],
+   "avis": "Le meilleur choix en bénévolat : en français, ouvert aux nouvelles arrivantes, et valorisant sur un CV.",
+   "details": [
+    {
+     "l": "Mission",
+     "v": "Participer aux décisions d'un organisme qui lutte contre la violence faite aux femmes"
+    },
+    {
+     "l": "Durée",
+     "v": "6 mois à un an"
+    },
+    {
+     "l": "Langue",
+     "v": "Annonce en français"
+    },
+    {
+     "l": "Exigences",
+     "v": "Intégrité, écoute, esprit d'analyse, bonne disponibilité"
+    },
+    {
+     "l": "Vérification",
+     "v": "Casier judiciaire demandé"
+    },
+    {
+     "l": "Réponse",
+     "v": "Environ une semaine"
+    },
+    {
+     "l": "Pour postuler",
+     "v": "Compte Bénévoles Ottawa à créer"
+    }
+   ],
+   "plus": [
+    "Un profil finances est utile à un conseil",
+    "Réseau francophone",
+    "Nouveaux arrivants bienvenus selon l'annonce"
+   ],
+   "moins": [
+    "Demande de la disponibilité",
+    "Sujet difficile"
+   ],
+   "ask": [
+    "Nombre de réunions par mois",
+    "Le poste de trésorière est-il libre ?",
+    "CV conseillé : Finances publiques, en français"
+   ],
+   "url": "https://volunteerottawa.ca/volunteer-job/administratrices-pour-le-conseil-dadministration-de-maison-damitie/",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "cv377688",
+   "type": "emploi",
+   "titre": "Coordonnatrice des programmes et des partenariats",
+   "org": "Fondation Rideau Hall",
+   "salaire": "56 500 à 61 000 $ par an",
+   "lieu": "Ottawa, hybride",
+   "limite": "2027-01-03",
+   "sc": [
+    8.5,
+    7.5,
+    7.5,
+    7
+   ],
+   "avis": "À envoyer en priorité : coordination, partenaires et événements officiels, très proche du profil.",
+   "details": [
+    {
+     "l": "Contrat",
+     "v": "Temps plein, permanent, 2 postes"
+    },
+    {
+     "l": "Missions",
+     "v": "Suivi de programmes, logistique d'événements, relations avec les partenaires, recherche, rapports, bases de données"
+    },
+    {
+     "l": "Expérience",
+     "v": "2 ans en coordination de programmes ou de projets"
+    },
+    {
+     "l": "Diplôme",
+     "v": "Postsecondaire ou expérience équivalente"
+    },
+    {
+     "l": "Langues",
+     "v": "Annonce en français et en anglais, niveau non précisé dans la partie lue"
+    },
+    {
+     "l": "Avantages",
+     "v": "Assurance santé dès le premier jour, retraite, 15 jours de congé"
+    },
+    {
+     "l": "Vérification",
+     "v": "Enquête de sécurité obligatoire"
+    },
+    {
+     "l": "Pour postuler",
+     "v": "Portail carrières de la fondation"
+    }
+   ],
+   "plus": [
+    "Expérience demandée courte",
+    "Organisme prestigieux lié au gouverneur général",
+    "Salaire affiché"
+   ],
+   "moins": [
+    "Date limite très proche, pendant les fêtes",
+    "L'enquête de sécurité peut être longue",
+    "Un peu de réseaux sociaux à gérer"
+   ],
+   "ask": [
+    "Choisir l'un des deux postes : innovation ou conférence sur le leadership",
+    "CV conseillé : Générique ou General, avec l'expérience internationale en tête"
+   ],
+   "url": "https://www.charityvillage.com/job/coordinator-programs-and-partnerships-coordonnateur-ou-coordonnatrice-des-programmes-et-des-377688",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "v-seochc-accueil",
+   "type": "benevolat",
+   "titre": "Accueil et soutien administratif, clinique d'impôts",
+   "org": "Centre de santé communautaire du sud-est d'Ottawa (SEOCHC)",
+   "salaire": "Bénévole, horaires souples",
+   "lieu": "1355, rue Bank, Ottawa",
+   "limite": "2027-01-15",
+   "sc": [
+    7.5,
+    7,
+    8.5,
+    8.5
+   ],
+   "avis": "Excellent premier pas : une expérience de bureau canadienne, de février à avril.",
+   "details": [
+    {
+     "l": "Mission",
+     "v": "Accueillir, vérifier les documents, fixer les rendez-vous, tenir les statistiques"
+    },
+    {
+     "l": "Durée",
+     "v": "Février à avril, moins de 6 mois"
+    },
+    {
+     "l": "Horaires",
+     "v": "Du lundi au vendredi, en journée"
+    },
+    {
+     "l": "Langue",
+     "v": "Annonce en anglais"
+    },
+    {
+     "l": "Atout",
+     "v": "Fait découvrir le système d'impôts canadien"
+    },
+    {
+     "l": "Pour postuler",
+     "v": "Site Bénévoles Ottawa"
+    }
+   ],
+   "plus": [
+    "Aucune expérience canadienne demandée dans la partie lue",
+    "Permet d'obtenir une référence locale",
+    "Pratique de l'anglais"
+   ],
+   "moins": [
+    "En journée : difficile avec un emploi à temps plein"
+   ],
+   "ask": [
+    "Vérification de casier demandée ?",
+    "CV conseillé : Administrative Officer, en anglais"
+   ],
+   "url": "https://volunteerottawa.ca/volunteer-job/front-desk-administrative-support-volunteer-community-volunteer-income-tax-program-cvitp/",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "cv376658",
+   "type": "emploi",
+   "titre": "Gestionnaire, impact et évaluation",
+   "org": "Fondation canadienne du rein",
+   "salaire": "80 000 à 85 000 $ par an",
+   "lieu": "Montréal et autres lieux, hybride ; Ottawa à confirmer",
+   "limite": "2027-02-16",
+   "sc": [
+    8.5,
+    6,
+    9,
+    5.5
+   ],
+   "avis": "Ambitieux mais très proche du profil données : prendre le temps de soigner le dossier.",
+   "details": [
+    {
+     "l": "Contrat",
+     "v": "Temps plein, durée de 4 ans"
+    },
+    {
+     "l": "Missions",
+     "v": "Mesurer les résultats, collecter et analyser les données, tableaux de bord, former les équipes, usage de l'IA"
+    },
+    {
+     "l": "Expérience",
+     "v": "3 à 5 ans en évaluation, suivi de performance ou analyse de données"
+    },
+    {
+     "l": "Diplôme",
+     "v": "Universitaire : analyse de données, administration publique ou proche"
+    },
+    {
+     "l": "Outils",
+     "v": "Excel avancé, SharePoint, Power BI"
+    },
+    {
+     "l": "Langues",
+     "v": "Français avancé (30 %) et anglais avancé (70 %)"
+    },
+    {
+     "l": "Pour postuler",
+     "v": "Candidature rapide sur CharityVillage"
+    }
+   ],
+   "plus": [
+    "Power BI, statistique et rédaction demandés",
+    "Le français est un vrai avantage",
+    "Bon salaire et date limite lointaine"
+   ],
+   "moins": [
+    "Anglais avancé exigé, au-dessus du B2",
+    "Expérience associative préférée"
+   ],
+   "ask": [
+    "Peut-on travailler depuis Ottawa ?",
+    "CV conseillé : Data Analyst, en anglais"
+   ],
+   "url": "https://www.charityvillage.com/job/manager-impact-evaluation-gestionnaire-impact-et-evaluation-376658",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "cv377471",
+   "type": "emploi",
+   "titre": "Coordonnatrice, administration corporative",
+   "org": "Sport Intégrité Canada",
+   "salaire": "48 000 à 57 000 $ par an",
+   "lieu": "Ottawa, hybride",
+   "limite": "2027-01-11",
+   "sc": [
+    7.5,
+    8.5,
+    6.5,
+    7.5
+   ],
+   "avis": "Bonne cible : poste bilingue, expérience demandée courte.",
+   "details": [
+    {
+     "l": "Contrat",
+     "v": "Temps plein"
+    },
+    {
+     "l": "Domaine",
+     "v": "Soutien administratif"
+    },
+    {
+     "l": "Expérience",
+     "v": "2 à 3 ans"
+    },
+    {
+     "l": "Langues",
+     "v": "Anglais et français exigés"
+    },
+    {
+     "l": "Missions",
+     "v": "Non affichées sur CharityVillage : lire l'annonce complète"
+    }
+   ],
+   "plus": [
+    "Le français est exigé",
+    "Correspond à une expérience administrative"
+   ],
+   "moins": [
+    "Description incomplète",
+    "Salaire moyen"
+   ],
+   "ask": [
+    "Lire la description complète avec le bouton Apply",
+    "CV conseillé : Agente administrative"
+   ],
+   "url": "https://www.charityvillage.com/job/coordinator-corporate-administrationcoordonnateurrice-administration-corporative-377471",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "v-onfe-tuteur",
+   "type": "benevolat",
+   "titre": "Tutrice en ligne après l'école",
+   "org": "Réseau d'Ottawa pour l'éducation (ONFE)",
+   "salaire": "Bénévole, 30 à 60 minutes par semaine",
+   "lieu": "En ligne",
+   "limite": "2027-06-15",
+   "sc": [
+    8,
+    7,
+    6.5,
+    7.5
+   ],
+   "avis": "Idéal en complément d'un emploi : peu de temps, et une expérience d'enseignement compte.",
+   "details": [
+    {
+     "l": "Mission",
+     "v": "Aider un élève, du primaire à la fin du secondaire, dans une matière scolaire"
+    },
+    {
+     "l": "Horaires",
+     "v": "Une fois par semaine, entre 16 h et 19 h"
+    },
+    {
+     "l": "Durée",
+     "v": "6 mois à un an"
+    },
+    {
+     "l": "Exigences",
+     "v": "18 ans et plus, 2 références"
+    },
+    {
+     "l": "Vérification",
+     "v": "Casier, secteur vulnérable ; une lettre évite les frais"
+    }
+   ],
+   "plus": [
+    "Se fait depuis la maison",
+    "Utile pour viser le tutorat ou la suppléance"
+   ],
+   "moins": [
+    "Deux références à fournir",
+    "Démarches avant de commencer"
+   ],
+   "ask": [
+    "Des élèves francophones ont-ils besoin d'aide ?",
+    "CV conseillé : Enseignante ou Teacher"
+   ],
+   "url": "https://volunteerottawa.ca/volunteer-job/virtual-after-school-tutor/",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "cv373566",
+   "type": "emploi",
+   "titre": "Coordonnatrice administrative",
+   "org": "Fondation Aga Khan Canada",
+   "salaire": "51 500 à 57 000 $ par an",
+   "lieu": "Ottawa, sur place",
+   "limite": "2026-12-31",
+   "sc": [
+    8,
+    6,
+    7,
+    7
+   ],
+   "avis": "Urgent et pertinent : une organisation de développement international.",
+   "details": [
+    {
+     "l": "Contrat",
+     "v": "Temps plein"
+    },
+    {
+     "l": "Domaine",
+     "v": "Soutien administratif"
+    },
+    {
+     "l": "Niveau",
+     "v": "Expérimentée, sans encadrement"
+    },
+    {
+     "l": "Langues",
+     "v": "Non indiquées"
+    },
+    {
+     "l": "Missions",
+     "v": "Non affichées sur CharityVillage : lire l'annonce complète"
+    }
+   ],
+   "plus": [
+    "Une expérience en coopération internationale se démarque",
+    "Salaire affiché"
+   ],
+   "moins": [
+    "Date limite très proche, pendant les fêtes",
+    "Travail sur place",
+    "Description incomplète"
+   ],
+   "ask": [
+    "Lire la description complète avec le bouton Apply",
+    "CV conseillé : Administrative Officer, en anglais"
+   ],
+   "url": "https://www.charityvillage.com/job/administrative-coordinator-373566",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "jb50903146",
+   "type": "emploi",
+   "titre": "Chercheuse en sciences sociales",
+   "org": "Institut Vanier de la famille",
+   "salaire": "70 360 à 93 640 $ par an, à négocier",
+   "lieu": "Nepean (Ottawa), hybride",
+   "limite": "2027-01-01",
+   "sc": [
+    7.5,
+    6,
+    9,
+    5
+   ],
+   "avis": "À tenter en répondant vite : analyses statistiques et économiques, très bon salaire.",
+   "details": [
+    {
+     "l": "Contrat",
+     "v": "Permanent, temps plein, 37,5 h, horaires souples"
+    },
+    {
+     "l": "Début",
+     "v": "À partir du 15 février 2027"
+    },
+    {
+     "l": "Missions",
+     "v": "Analyser des données, études démographiques, sociales et économiques, rédaction, évaluation"
+    },
+    {
+     "l": "Diplôme",
+     "v": "Maîtrise ou expérience équivalente"
+    },
+    {
+     "l": "Expérience",
+     "v": "Un atout, pas une obligation"
+    },
+    {
+     "l": "Langue",
+     "v": "Anglais"
+    },
+    {
+     "l": "Avantages",
+     "v": "Santé, retraite, stationnement gratuit"
+    },
+    {
+     "l": "Admissibilité",
+     "v": "Résidents permanents acceptés"
+    }
+   ],
+   "plus": [
+    "Maîtrise et statistique : au profil",
+    "Soutien aux nouveaux arrivants annoncé",
+    "Début en février seulement"
+   ],
+   "moins": [
+    "Domaines cités : sociologie, psychologie, politique",
+    "Rédaction en anglais de haut niveau",
+    "Date limite le 1er janvier"
+   ],
+   "ask": [
+    "Joindre un exemple de note d'analyse non confidentielle",
+    "CV conseillé : Data Analyst, en anglais"
+   ],
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50903146",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "cv372374",
+   "type": "emploi",
+   "titre": "Commis aux comptes fournisseurs",
+   "org": "Congrès du travail du Canada",
+   "salaire": "70 979 $ par an, semaine de 4 jours (30 h)",
+   "lieu": "Ottawa, au bureau",
+   "limite": "2027-01-04",
+   "sc": [
+    6,
+    7,
+    9,
+    5
+   ],
+   "avis": "Conditions excellentes. Atout : l'annonce cite Sage.",
+   "details": [
+    {
+     "l": "Contrat",
+     "v": "Contrat à temps plein, syndiqué"
+    },
+    {
+     "l": "Missions",
+     "v": "Notes de frais, cartes de crédit, comptes fournisseurs, virements internationaux, fin de mois"
+    },
+    {
+     "l": "Expérience",
+     "v": "3 à 5 ans en administration et comptabilité, équivalences étudiées"
+    },
+    {
+     "l": "Outils",
+     "v": "MS Office, Sage ou Accpac"
+    },
+    {
+     "l": "Langues",
+     "v": "Anglais exigé, français un atout"
+    },
+    {
+     "l": "Avantages",
+     "v": "Santé, dentaire, retraite, stationnement gratuit"
+    },
+    {
+     "l": "Pour postuler",
+     "v": "Par courriel, concours no 290, adresse dans l'annonce"
+    }
+   ],
+   "plus": [
+    "30 heures par semaine",
+    "Sage est cité",
+    "Français apprécié"
+   ],
+   "moins": [
+    "Expérience de paie demandée",
+    "Poste sous le niveau du profil",
+    "Durée du contrat non précisée"
+   ],
+   "ask": [
+    "Durée du contrat",
+    "CV conseillé : Public Finance Analyst, en anglais, avec Sage X3 mis en avant"
+   ],
+   "url": "https://www.charityvillage.com/job/accounts-payable-clerk-372374",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "cv377654",
+   "type": "benevolat",
+   "titre": "Membre du conseil, profil finances",
+   "org": "Interval House of Ottawa",
+   "salaire": "Bénévole, 5 à 10 heures par mois",
+   "lieu": "Ottawa, hybride",
+   "limite": "2027-01-15",
+   "sc": [
+    6.5,
+    6,
+    8.5,
+    4.5
+   ],
+   "avis": "Belle carte de visite, mais engagement long et expertise comptable demandée.",
+   "details": [
+    {
+     "l": "Mission",
+     "v": "Siéger au conseil d'une maison d'hébergement pour victimes de violence"
+    },
+    {
+     "l": "Engagement",
+     "v": "2 ans au minimum, un comité"
+    },
+    {
+     "l": "Profil",
+     "v": "Expertise en comptabilité"
+    },
+    {
+     "l": "Entretien",
+     "v": "En mai"
+    },
+    {
+     "l": "Langue",
+     "v": "Annonce en anglais"
+    },
+    {
+     "l": "Dossier",
+     "v": "CV, lettre et trois questions"
+    }
+   ],
+   "plus": [
+    "Réseau et responsabilité",
+    "Expérience de conseil non obligatoire"
+   ],
+   "moins": [
+    "Deux ans minimum",
+    "Réponse tardive",
+    "Normes comptables canadiennes à connaître"
+   ],
+   "ask": [
+    "Un profil finance suffit-il sans titre comptable ?"
+   ],
+   "url": "https://www.charityvillage.com/job/board-directors-finance-377654",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "jb50973069",
+   "type": "emploi",
+   "titre": "Comptable junior",
+   "org": "Coventry Connections",
+   "salaire": "43 000 à 45 000 $ par an",
+   "lieu": "Ottawa, sur place",
+   "limite": "",
+   "sc": [
+    6,
+    6,
+    4,
+    7
+   ],
+   "avis": "Solution de secours pour une première expérience : salaire bas pour le profil.",
+   "details": [
+    {
+     "l": "Contrat",
+     "v": "Temps plein"
+    },
+    {
+     "l": "Début",
+     "v": "Dès que possible"
+    },
+    {
+     "l": "Missions",
+     "v": "Non affichées sur le Guichet-Emplois"
+    },
+    {
+     "l": "Publiée",
+     "v": "18 décembre 2026"
+    }
+   ],
+   "plus": [
+    "Poste débutant, plus accessible"
+   ],
+   "moins": [
+    "Salaire faible",
+    "Très peu d'informations"
+   ],
+   "ask": [
+    "Lire l'annonce complète sur Indeed",
+    "CV conseillé : Public Finance Analyst, en anglais"
+   ],
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973069",
+   "vu": "2026-12-22"
+  }
+ ]
+}

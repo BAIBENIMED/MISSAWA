@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Missawa</title>
+<meta name="description" content="Studios meublés, emplois et bénévolat à Ottawa, avec un compte rendu et une note pour chaque offre.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Marcellus&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a0a11);--ink:light-dark(#2b0f1a,#f9eaec);--soft:light-dark(#6f4f5a,#cfadb7);--line:light-dark(#ecdfe2,#44232f);--acc:light-dark(#17695c,#7dcdbb);--vin:#5a1430;--ice:light-dark(#dfeaf0,#4c4459);--fig:light-dark(#3a0d1f,#fbe3dc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1180px;margin:auto;padding-inline:max(5vw,18px)}
+h1,h2,.fin,.prix{font-family:Marcellus,Georgia,serif;font-weight:400}
+header{background:linear-gradient(#3a0d1f,#7d2340 42%,#d9736c 72%,#f8c3a2 92%);color:#fff}
+header .w{padding-top:clamp(28px,4vw,52px);position:relative;z-index:1}
+h1{font-size:clamp(46px,7.5vw,84px);line-height:1;margin:0 0 14px}
+header p{margin:0 0 6px;max-width:46ch}#maj{font-size:15px;color:#fbdfdc}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+nav a{color:#fff;text-decoration:none;font-weight:600;padding:10px 22px;min-height:44px;border:1px solid #ffffff8c;border-radius:4px}
+nav a[aria-current]{background:#fff;border-color:#fff;color:#5a1430}
+#vue{display:block;width:100%;height:clamp(230px,33vw,430px);margin:clamp(-150px,-9vw,-10px) 0 -1px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;padding-block:28px;align-items:center}
+button,select{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;padding:8px 16px;border-radius:4px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover,select:hover{border-color:var(--acc)}
+button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+ul{list-style:none;margin:0;padding:0}
+.c{display:grid;grid-template-columns:112px minmax(0,1fr) 190px;gap:10px 32px;padding:36px 0;border-top:1px solid var(--line);align-items:start}
+.c.une{--bg:#4a1028;--ink:#fff;--soft:#eec6cd;--line:#7d3c54;--acc:#8fdcca;background:var(--bg);color:var(--ink);border:0;border-radius:6px;padding:clamp(22px,3.5vw,44px);margin-bottom:16px}
+.p{text-align:center}.ring{display:grid;place-items:center;width:104px;aspect-ratio:1;margin:auto;border-radius:50%;background:radial-gradient(closest-side,var(--bg) 90%,#0000 92%),conic-gradient(var(--acc) calc(var(--v)*10%),var(--line) 0)}
+.fin{font-size:38px;line-height:1}.p small{display:block;font-size:14px;line-height:1.4;color:var(--soft);margin-top:8px}
+h2{font-size:clamp(23px,2.6vw,29px);line-height:1.2;margin:0 0 12px}.une h2{font-size:clamp(27px,3.6vw,40px)}
+.g,.n{font:600 14px Figtree,system-ui,sans-serif;border:1px solid var(--acc);color:var(--acc);padding:3px 10px;border-radius:4px;margin-left:10px;white-space:nowrap;vertical-align:middle}.n{background:var(--acc);color:var(--bg)}
+dl{display:grid;grid-template-columns:minmax(0,128px) minmax(0,1fr);gap:6px 16px;margin:0}dt{color:var(--soft)}dd{margin:0}
+.avis{margin:14px 0 0;max-width:62ch;font-weight:600}
+.prix{font-size:34px;line-height:1.1;margin:0}.une .prix{font-size:44px}.prix small{display:block;font:14px Figtree,system-ui,sans-serif;color:var(--soft);margin-top:4px}
+.a{display:flex;flex-direction:column;gap:10px}
+.a a{background:var(--vin);color:#fff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:4px;text-align:center;min-height:44px}.a a:hover{background:#7d2340}.une .a a{background:#fff;color:#5a1430}
+.a label{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:600}
+details{margin-top:12px}summary{cursor:pointer;font-weight:600;color:var(--acc);padding:10px 0}
+.cr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:8px 36px;padding-top:6px}.cr>div{border-top:1px solid var(--line)}
+h3{font-size:16px;margin:14px 0 8px}.pt{list-style:disc;padding-left:20px}.pt li{padding:2px 0}
+.b{display:grid;grid-template-columns:minmax(0,1fr) 72px 34px;gap:10px;align-items:center;padding:3px 0}.b i{height:6px;background:var(--line);border-radius:3px;overflow:hidden}.b s{display:block;height:100%;background:var(--acc)}
+footer{background:linear-gradient(#5a1430,#3a0d1f);color:#fbe3e4;margin-top:40px;padding-block:44px 56px}footer .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:8px 48px}footer p{margin:0 0 12px}footer b{color:#fff}footer a{color:#8fdcca}
+@media(max-width:860px){.c{grid-template-columns:92px minmax(0,1fr);gap:16px 22px}.ring{width:84px}.fin{font-size:31px}.a{grid-column:1/-1;flex-flow:row wrap;align-items:center;gap:12px 16px}.prix{flex:1 0 100%}.prix small{display:inline;margin-left:8px}}
+@media(max-width:700px){#vue{margin-top:18px}}
+@media(max-width:560px){.c{grid-template-columns:minmax(0,1fr)}.p{display:flex;align-items:center;gap:14px;text-align:start}.ring{margin:0}.p small{margin:0}dl{grid-template-columns:minmax(0,100px) minmax(0,1fr)}.a a{flex:1 0 100%}}
+.envoi{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:24px;color:var(--soft)}.envoi label{color:var(--ink);font-weight:600}input{font:16px Figtree,system-ui,sans-serif;min-height:44px;width:170px;padding:8px 12px;border-radius:4px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+</style></head><body>
+<header><div class="w"><h1>Missawa</h1>
+<p data-t="studios">S'installer à Ottawa : des studios meublés à 1&nbsp;600&nbsp;$ par mois ou moins, bien situés et faciles à vivre.</p>
+<p data-t="emplois" hidden>S'installer à Ottawa : des emplois en finance, données et administration, et du bénévolat pour une première expérience canadienne.</p>
+<p id="maj" role="status">Chargement des annonces…</p>
+<nav aria-label="Pages"><a href="#studios">Studios</a><a href="#emplois">Emploi et bénévolat</a></nav></div>
+<svg id="vue" viewBox="0 0 1440 430" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg></header>
+<main class="w"><div class="tools">
+<button id="f-new" aria-pressed="false">Nouveautés</button>
+<button data-t="studios" id="f-inc" aria-pressed="false">Tout inclus</button>
+<button data-t="studios" id="f-sur" aria-pressed="false">Criminalité faible ou moyenne</button>
+<button data-t="emplois" id="f-emp" aria-pressed="false" hidden>Emplois</button>
+<button data-t="emplois" id="f-ben" aria-pressed="false" hidden>Bénévolat</button>
+<button id="f-fav" aria-pressed="false">Mes favoris</button>
+<select id="tri" aria-label="Trier"><option value="f">Meilleure note finale</option><option value="c">Meilleure note de Claude</option><option value="d" id="t-d">Les moins chers</option></select>
+<span id="msg" role="status"></span>
+</div><div class="envoi"><label>Votre prénom <input id="nom" maxlength="30" autocomplete="given-name"></label><button id="envoi">Copier mes notes</button><span>Collez-les ensuite dans un message pour les partager.</span></div><ul id="liste"></ul></main>
+<footer><div class="w"><p><b>Note finale :</b> moitié note de Claude, moitié moyenne de vos notes. Sans note de votre part, elle reprend celle de Claude. Vos notes restent sur votre appareil jusqu'à ce que vous les envoyiez avec « Copier mes notes ».</p><div data-t="studios"><p><b>Avant de payer :</b> visitez le logement et signez le bail. Méfiez-vous d'un propriétaire « à l'étranger » ou qui réclame un virement pour réserver.</p>
+<p><b>Criminalité du secteur :</b> repère tiré des taux 2025 de la police d'Ottawa par grand secteur, <a href="https://www.ctvnews.ca/ottawa/article/ottawa-wards-with-the-highest-and-lowest-crime-rates-in-2025/">publiés par CTV</a>. Faible : moins de 3 000 crimes pour 100 000 habitants. Moyenne : de 3 000 à 7 000. Élevée : plus de 7 000. Ce n'est pas une garantie pour une rue précise.</p></div><p data-t="emplois" hidden><b>Attention :</b> un employeur sérieux ne demande jamais d'argent. Lisez toujours l'annonce d'origine avant de postuler.</p><p>Annonces relevées sur Kijiji, Craigslist, CharityVillage, le Guichet-Emplois et Bénévoles Ottawa. Elles peuvent être louées ou modifiées à tout moment. Vos favoris restent sur votre appareil.</p></div></footer>
+<script type="module">
+const $=i=>document.getElementById(i),st={},esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const vide={maj:'',debut:'',items:[]},S={};
+const D={studios:S.studios||vide,emplois:S.emplois||vide};
+const CR={studios:[['Sécurité du secteur',30],['Commerces et transports',25],['Confort du logement',20],['Prix',15],['Fiabilité de l’annonce',10]],emplois:[['Accord avec le profil',40],['Langues',20],['Conditions ou expérience gagnée',20],['Chances d’être retenue',20]]};
+let live=false,tab='studios',fav=new Set(),notes={},moi=null,pret=false,db=null,attente=false;
+try{fav=new Set(JSON.parse(localStorage.getItem('favoris')||'[]'))}catch{}
+const loc=d=>{const t=new Date(d+'T12:00');return isNaN(t)?'':t};
+const jour=(d,o={weekday:'long',day:'numeric',month:'long',year:'numeric'})=>loc(d)?loc(d).toLocaleDateString('fr-FR',o):'';
+const f1=n=>n.toLocaleString('fr-FR',{minimumFractionDigits:1,maximumFractionDigits:1});
+const neuf=x=>x.vu===D[tab].maj&&x.vu>D[tab].debut;
+const passe=x=>x.limite&&loc(x.limite)&&loc(x.limite)<new Date(new Date().setHours(0,0,0,0));
+const claude=x=>CR[tab].reduce((s,[,p],i)=>s+(Number(x.sc?.[i])||0)*p/100,0);
+const autres=id=>Object.entries(notes).filter(([u])=>u!==moi).map(([,n])=>Number(n?.[id])).filter(v=>v>0);
+const mienne=id=>Number(notes[moi]?.[id])||0;
+const finale=x=>{const h=autres(x.id);if(mienne(x.id))h.push(mienne(x.id));return h.length?(claude(x)+h.reduce((a,b)=>a+b)/h.length)/2:claude(x)};
+const liste=(t,a)=>a?.length?`<h3>${t}</h3><ul class="pt">${a.map(v=>`<li>${esc(v)}</li>`).join('')}</ul>`:'';
+function resume(x){const h=autres(x.id);return `Claude ${f1(claude(x))}${mienne(x.id)?' · Vous '+f1(mienne(x.id)):''}${h.length?' · Autre'+(h.length>1?'s':'')+' '+h.map(f1).join(', '):''}`}
+function note(c,x){const v=finale(x);c.querySelector('.fin').textContent=f1(v);c.querySelector('.ring').style.setProperty('--v',v);c.querySelector('.det').textContent=resume(x)}
+function carte(x,k){
+ const s=tab==='studios',ouvert=$('d-'+x.id)?.open?' open':'',v=finale(x);
+ const faits=s?[['Inclus',x.inclus],['Quartier',x.quartier],['Disponible',x.dispo]]:[['Organisme',x.org],['Conditions',x.salaire],['Lieu',x.lieu],['Date limite',x.limite?jour(x.limite):'Non indiquée']];
+ const dl=a=>'<dl>'+a.map(([l,t])=>`<dt>${esc(l)}</dt><dd>${esc(t)}</dd>`).join('')+'</dl>';
+ return `<li class="c${k?'':' une'}" data-id="${esc(x.id)}"><div class="p"><div class="ring" style="--v:${v}"><span class="fin">${f1(v)}</span></div><small>note sur 10<br><span class="det">${resume(x)}</span></small></div>
+<div><h2>${esc(x.titre)}${s?'':`<span class="g">${x.type==='benevolat'?'Bénévolat':'Emploi'}</span>`}${neuf(x)?'<span class="n">Nouveau</span>':''}</h2>${dl(faits)}<p class="avis">${esc(x.avis)}</p>
+<details id="d-${esc(x.id)}"${ouvert}><summary>Compte rendu complet</summary><div class="cr"><div><h3>Détails</h3>${dl((x.details||[]).map(d=>[d.l,d.v]))}</div><div>${liste('Points forts',x.plus)}${liste('Points faibles',x.moins)}</div><div>${liste('À demander ou à faire',x.ask)}</div>
+<div><h3>Note de Claude</h3>${CR[tab].map(([l,p],i)=>`<div class="b"><span>${l} (${p} %)</span><i><s style="width:${Math.min(10,Math.max(0,Number(x.sc?.[i])||0))*10}%"></s></i><b>${f1(Number(x.sc?.[i])||0)}</b></div>`).join('')}</div></div></details></div>
+<div class="a">${s?`<p class="prix">${esc(Number(x.prix).toLocaleString('fr-FR'))} $<small>par mois</small></p>`:''}${/^https:\/\//.test(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">Voir l'annonce</a>`:''}<label>Votre note<select data-n="${esc(x.id)}" id="n-${esc(x.id)}"${pret?'':' disabled'}><option value="">–</option>${[...Array(10)].map((_,i)=>`<option${mienne(x.id)===i+1?' selected':''}>${i+1}</option>`).join('')}</select></label><button data-f="${esc(x.id)}" aria-pressed="${fav.has(x.id)}">${fav.has(x.id)?'Favori':'Garder'}</button></div></li>`}
+function draw(){
+ const a=document.activeElement;if(a?.dataset?.n){attente=true;return}attente=false;
+ const d=D[tab],vis=d.items.filter(x=>!passe(x)),n=vis.filter(neuf).length;
+ document.querySelectorAll('[data-t]').forEach(e=>e.hidden=e.dataset.t!==tab);
+ document.querySelectorAll('nav a').forEach(e=>e.getAttribute('href')==='#'+tab?e.setAttribute('aria-current','page'):e.removeAttribute('aria-current'));
+ $('maj').textContent=d.maj?(true?'Mise à jour : ':'Sélection du ')+jour(d.maj)+'. '+vis.length+' offres'+(n?', dont '+n+' nouvelle'+(n>1?'s':''):'')+'.':'Chargement…';
+ let L=vis.filter(x=>(!st.new||neuf(x))&&(!st.fav||fav.has(x.id))&&(tab==='studios'?(!st.inc||x.toutInclus)&&(!st.sur||/faible|moyenne/.test(x.quartier||'')):(!st.emp||x.type==='emploi')&&(!st.ben||x.type==='benevolat')));
+ const t=$('tri').value;
+ L=[...L].sort((a,b)=>t==='c'?claude(b)-claude(a):t==='d'?(tab==='studios'?a.prix-b.prix:(a.limite||'9999').localeCompare(b.limite||'9999')):finale(b)-finale(a));
+ $('t-d').textContent=tab==='studios'?'Les moins chers':'Date limite la plus proche';
+ $('liste').innerHTML=L.map(carte).join('')||'<li class="vide"><p>Aucune offre avec ces filtres.</p></li>';
+}
+for(const k of['new','inc','sur','emp','ben','fav'])$('f-'+k).onclick=e=>{st[k]=!st[k];if(k==='emp'&&st.emp){st.ben=false;$('f-ben').setAttribute('aria-pressed',false)}if(k==='ben'&&st.ben){st.emp=false;$('f-emp').setAttribute('aria-pressed',false)}e.currentTarget.setAttribute('aria-pressed',st[k]);draw()};
+$('tri').onchange=draw;
+$('liste').onclick=e=>{const b=e.target.closest('[data-f]');if(!b)return;const i=b.dataset.f;fav.has(i)?fav.delete(i):fav.add(i);try{localStorage.setItem('favoris',JSON.stringify([...fav]))}catch{}draw();[...document.querySelectorAll('[data-f]')].find(x=>x.dataset.f===i)?.focus()};
+$('liste').onchange=e=>{const s=e.target;if(!s.dataset?.n||!pret)return;const id=s.dataset.n,avant=notes[moi]||{},n={...avant};s.value?n[id]=Number(s.value):delete n[id];notes={...notes,[moi]:n};
+ const x=D[tab].items.find(i=>i.id===id),c=s.closest('.c');note(c,x);
+ try{localStorage.setItem('mesnotes',JSON.stringify(n));$('msg').textContent='Note gardée sur cet appareil.'}catch{$('msg').textContent='Note non gardée : la navigation privée la bloque.'}};
+$('liste').addEventListener('focusout',()=>setTimeout(()=>attente&&draw()));
+const route=()=>{tab=location.hash==='#emplois'?'emplois':'studios';draw()};addEventListener('hashchange',route);
+// Le Parlement et le canal Rideau gelé, au crépuscule ; lumière à gauche
+{const P=(d,f,x='')=>`<path d="${d}" fill="${f}" ${x}/>`,R=(x,y,w,h,f)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`;
+const fen=(x,y,n,p,f='#ffd9a0',w=7,h=17)=>[...Array(n)].map((_,i)=>P(`M${x+i*p} ${y+h}v${-h+4}q${w/2} -8 ${w} 0v${h-4}z`,(i*7+x)%5<3?f:'#6d2a3c')).join('');
+const bat=(x,y,w,h,r,c='#d99a8b',o='#a5586a')=>R(x,y,w,h,c)+R(x+w*.72,y,w*.28,h,o)+P(`M${x-5} ${y}l14 ${-r}h${w-18}l14 ${r}z`,'#4f9484')+P(`M${x+w*.72} ${y}v${-r}h${w*.28-9}l14 ${r}z`,'#2c6460')+R(x-5,y-2,w+10,3,'#fbe6df');
+const tour=(x,y,w,h,r,c='#e2a796',o='#a5586a')=>R(x,y,w,h,c)+R(x+w*.6,y,w*.4,h,o)+P(`M${x-3} ${y}L${x+w/2} ${y-r}L${x+w+3} ${y}z`,'#4f9484')+P(`M${x+w/2} ${y-r}L${x+w+3} ${y}H${x+w*.6}z`,'#2c6460');
+const sapin=(x,y,k)=>[0,1,2].map(i=>P(`M${x} ${y-(74-i*20)*k}q${6*k} ${22*k} ${(13+i*6)*k} ${32*k}h${-(26+i*12)*k}q${7*k} ${-10*k} ${(13+i*6)*k} ${-32*k}z`,'#4a1a35')+P(`M${x} ${y-(74-i*20)*k}q${-6*k} ${22*k} ${-(13+i*6)*k} ${32*k}l${9*k} ${-6*k}z`,'#fff','opacity=".75"')).join('');
+const pat=(x,y,k,d)=>`<g transform="translate(${x} ${y}) scale(${k*d} ${k})" fill="none" stroke="${'var(--fig)'}" stroke-width="5" stroke-linecap="round"><circle cx="7" cy="-43" r="4.5" fill="var(--fig)" stroke-width="1"/><path stroke-width="8" d="M5 -33L-3 -20"/><path d="M4 -32L16 -25M3 -31L-10 -31M-3 -19L7 -11L5 -1M-3 -19L-9 -9L-19 -5"/><path stroke-width="2" d="M0 1h12M-24 -2l9 -4"/></g>`;
+let v='<defs><linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f8c3a2"/><stop offset="1" stop-color="var(--ice)"/></linearGradient></defs>';
+for(let i=0;i<46;i++)if(i*331%1440>640||i*97%250>180)v+=`<circle cx="${i*331%1440}" cy="${i*97%250}" r="${1+i%3*.8}" fill="#fff" opacity=".7"/>`;
+v+=P('M0 292Q160 222 340 256T720 240T1080 250T1440 214V430H0z','#e58f83')+P('M0 312Q240 262 520 286T1000 278T1440 262V430H0z','#c2647018');
+// Château Laurier
+v+=bat(150,218,230,96,40,'#e8b8a4','#b8707a')+tour(140,196,34,118,58)+tour(356,186,38,128,64)+tour(250,190,30,60,50)+fen(186,236,8,20)+fen(186,268,8,20);
+// Colline et Parlement
+v+=P('M470 330Q540 296 640 292H1030Q1110 296 1180 334z','#8a3350');
+v+=bat(590,222,450,74,38)+tour(580,200,42,96,54)+tour(1008,200,42,96,54)+tour(690,206,26,90,40)+tour(914,206,26,90,40);
+v+=fen(630,236,3,19)+fen(630,266,3,19)+fen(724,236,3,17)+fen(724,266,3,17)+fen(856,236,3,17)+fen(856,266,3,17)+fen(948,236,3,19)+fen(948,266,3,19);
+v+=R(788,92,50,204,'#f0bda9')+R(820,92,18,204,'#b0616f')+R(782,150,62,5,'#fbe6df')+R(782,90,62,5,'#fbe6df')+fen(797,164,3,12,'#ffd9a0',7,56)+P('M800 296v-34q13 -18 26 0v34z','#4a1430')+'<circle cx="813" cy="122" r="17" fill="#fff6ea" stroke="#5a1430" stroke-width="3"/><path d="M813 111v11l8 5" fill="none" stroke="#5a1430" stroke-width="3" stroke-linecap="round"/>'
++P('M784 90L804 38H822L842 90z','#4f9484')+P('M813 38H822L842 90H820z','#2c6460')+P('M804 38L813 18L822 38z','#4f9484')+R(812,-6,2.5,26,'#fbe6df')+P('M814 -5q9 -4 16 0t14 0v12q-7 3 -14 0t-16 0z','#e23b3b');
+// Rives et glace
+v+=P('M0 326Q220 296 470 316T900 312T1440 300V430H0z','var(--bg)')+P('M770 318Q700 336 760 352T560 430H1130Q1130 384 960 358T850 318z','url(#gl)')
++P('M800 326Q770 340 830 356T720 430','none','stroke="#fff" stroke-width="2" opacity=".7"')+P('M826 326Q830 344 900 362T960 430','none','stroke="#fff" stroke-width="2" opacity=".7"');
+v+=[[60,352,1.5],[118,336,1],[452,330,.9],[498,344,1.25],[1130,334,.95],[1190,350,1.4],[1330,330,1],[1392,352,1.6]].map(a=>sapin(...a)).join('');
+v+=[[650,372],[1062,376]].map(([x,y])=>R(x-1.5,y-62,3,62,'#4a1430')+`<circle cx="${x}" cy="${y-66}" r="19" fill="#ffe2b0" opacity=".35"/><circle cx="${x}" cy="${y-66}" r="7" fill="#fff1d2"/>`).join('');
+v+=pat(790,352,.5,1)+pat(850,372,.8,-1)+pat(902,378,.8,-1)+pat(760,408,1.15,1);
+$('vue').innerHTML=v}
+route();
+// Notes de la personne sur cet appareil ; celles des autres viennent de data/notes.json
+let publiees={};
+const melange=()=>{const nom=$('nom').value.trim().toLowerCase(),o={};for(const[k,v]of Object.entries(publiees))if(k.toLowerCase()!==nom)o['p:'+k]=v;o.moi=notes.moi||{};notes=o;draw()};
+moi='moi';pret=true;
+try{notes={moi:JSON.parse(localStorage.getItem('mesnotes')||'{}')};$('nom').value=localStorage.getItem('prenom')||''}catch{}
+$('nom').onchange=()=>{try{localStorage.setItem('prenom',$('nom').value.trim())}catch{}melange()};
+$('envoi').onclick=async()=>{const nom=$('nom').value.trim(),n=Object.entries(notes.moi||{});
+ if(!nom){$('msg').textContent='Écrivez d’abord votre prénom.';$('nom').focus();return}
+ if(!n.length){$('msg').textContent='Donnez d’abord une note à une offre.';return}
+ const t='Notes Missawa de '+nom+'\n'+n.map(([id,v])=>{const x=[...D.studios.items,...D.emplois.items].find(i=>i.id===id);return v+'/10 : '+(x?x.titre:'offre retirée')+' ['+id+']'}).join('\n');
+ try{await navigator.clipboard.writeText(t);$('msg').textContent='Notes copiées : collez-les dans votre message.'}catch{prompt('Copiez vos notes :',t)}};
+const lire=f=>fetch('data/'+f+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
+const [a,b,c]=await Promise.allSettled(['annonces','emplois','notes'].map(lire));
+if(a.value?.items)D.studios=a.value;if(b.value?.items)D.emplois=b.value;publiees=c.value||{};melange();
+if(!a.value||!b.value)$('msg').textContent='Une partie des offres n’a pas pu être chargée. Rechargez la page.';
+</script></body></html>

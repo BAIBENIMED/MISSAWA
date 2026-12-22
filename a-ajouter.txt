@@ -1,0 +1,3 @@
+Collez ici un lien par ligne (studio, emploi ou bénévolat), puis cliquez sur « Commit changes ».
+Claude lit ce fichier chaque matin, ajoute les offres au site et vide la liste.
+
