@@ -634,6 +634,152 @@
    ],
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973069",
    "vu": "2026-12-22"
+  },
+  {
+   "id": "vo1291495247",
+   "type": "emploi",
+   "titre": "Réceptionniste, centres de soins de longue durée",
+   "org": "Ville d’Ottawa",
+   "salaire": "29,74 à 34,80 $ de l’heure (taux 2024), travail occasionnel",
+   "lieu": "Ottawa, quatre centres : Champlain, Carleton Lodge, Peter D. Clark, Garry J. Armstrong",
+   "limite": "2027-02-25",
+   "sc": [
+    6,
+    7.5,
+    6.5,
+    7.5
+   ],
+   "avis": "Bonne porte d’entrée à la Ville d’Ottawa : peu d’expérience demandée et du temps pour postuler, mais des heures non garanties.",
+   "details": [
+    {
+     "l": "Contrat",
+     "v": "Plusieurs postes occasionnels, sur appel, syndiqués (SCFP 503)"
+    },
+    {
+     "l": "Missions",
+     "v": "Accueil, téléphone, saisie de textes, fermeture des bureaux, attention à la sécurité des résidents"
+    },
+    {
+     "l": "Expérience",
+     "v": "1 an au minimum dans un travail semblable"
+    },
+    {
+     "l": "Diplôme",
+     "v": "12e année (fin du secondaire)"
+    },
+    {
+     "l": "Langues",
+     "v": "Selon le centre : anglais seul, français seul ou les deux"
+    },
+    {
+     "l": "Outils",
+     "v": "Word, Excel, courriel, frappe de 40 à 60 mots par minute"
+    },
+    {
+     "l": "Vérification",
+     "v": "Casier judiciaire, secteur vulnérable (niveau 3)"
+    },
+    {
+     "l": "Salaire de départ",
+     "v": "Peut commencer à 95 % du taux"
+    },
+    {
+     "l": "Numéro du concours",
+     "v": "23409"
+    }
+   ],
+   "plus": [
+    "Certains postes demandent le français",
+    "Un an d’expérience suffit",
+    "Employeur public et bon taux horaire"
+   ],
+   "moins": [
+    "Pas d’horaire garanti",
+    "Poste sous le niveau d’études du profil",
+    "Travail en soirée possible"
+   ],
+   "ask": [
+    "Combien d’heures par semaine en moyenne ?",
+    "Quel centre demande le français ?",
+    "CV conseillé : Agente administrative ou Administrative Officer"
+   ],
+   "url": "https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-ReceptionistClerk-CAS-Pool-ON-Ottawa%2C-ON/1291495247/",
+   "vu": "2026-12-22"
+  },
+  {
+   "id": "vo1291362047",
+   "type": "emploi",
+   "titre": "Agente du service à la clientèle, ServiceOttawa",
+   "org": "Ville d’Ottawa",
+   "salaire": "61 663 à 72 158 $ par an (taux 2024)",
+   "lieu": "Ottawa, plusieurs centres de services",
+   "limite": "2026-12-31",
+   "sc": [
+    5,
+    8,
+    8.5,
+    5
+   ],
+   "avis": "Très bon poste bilingue, mais les 3 ans de service à la clientèle demandés sont l’obstacle : à tenter si le dossier peut partir avant le 31 décembre.",
+   "details": [
+    {
+     "l": "Contrat",
+     "v": "Plusieurs postes à temps plein, permanents ou temporaires (jusqu’à 1 an)"
+    },
+    {
+     "l": "Horaires",
+     "v": "35 heures par semaine"
+    },
+    {
+     "l": "Missions",
+     "v": "Renseigner le public au comptoir, par téléphone et par écrit ; paiements, permis, contraventions de stationnement"
+    },
+    {
+     "l": "Expérience",
+     "v": "3 ans au minimum en service à la clientèle (comptoir ou centre d’appels)"
+    },
+    {
+     "l": "Diplôme",
+     "v": "12e année ; des études en service à la clientèle sont un atout"
+    },
+    {
+     "l": "Langues",
+     "v": "Français et anglais exigés dès l’embauche, à l’oral et à l’écrit"
+    },
+    {
+     "l": "Outils",
+     "v": "MS Office, logiciels de la Ville, SAP"
+    },
+    {
+     "l": "Vérification",
+     "v": "Casier judiciaire (niveau 2)"
+    },
+    {
+     "l": "Salaire de départ",
+     "v": "Peut commencer à 95 % du taux"
+    },
+    {
+     "l": "Numéro du concours",
+     "v": "23052"
+    }
+   ],
+   "plus": [
+    "Le bilinguisme français-anglais est exigé : un vrai avantage",
+    "Postes permanents et temps plein",
+    "Salaire solide dans le secteur public"
+   ],
+   "moins": [
+    "3 ans de service à la clientèle demandés",
+    "Il faut postuler pendant les fêtes",
+    "Liste de candidats classée par ancienneté"
+   ],
+   "ask": [
+    "L’expérience d’accueil et de relations avec des partenaires est-elle acceptée ?",
+    "Faut-il passer un test de langue ?",
+    "CV conseillé : Agente administrative, avec le contact avec le public en tête"
+   ],
+   "url": "https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Customer-Service-Agent-ON-Ottawa%2C-ON/1291362047/",
+   "vu": "2026-12-22"
   }
  ]
 }
