@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22",
+ "maj": "2026-12-23",
  "debut": "2026-12-22",
  "items": [
   {
@@ -800,6 +800,438 @@
    ],
    "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/furnished-studio-in-little-italy-lease-takeover/1747310926",
    "vu": "2026-12-22"
+  },
+  {
+   "id": "z603010",
+   "titre": "86, avenue Hinton Nord (Hintonburg)",
+   "prix": 1350,
+   "inclus": "charges à demander",
+   "toutInclus": false,
+   "meuble": true,
+   "dispo": "À demander",
+   "quartier": "Quartier urbain où l'on fait ses courses à pied, transports à proximité selon la fiche. Criminalité du secteur : moyenne.",
+   "sc": [
+    7.5,
+    7.5,
+    6.5,
+    6,
+    6
+   ],
+   "avis": "À vérifier puis à visiter : immeuble récent et bien équipé, mais il faut confirmer que ce prix vaut pour un studio meublé.",
+   "details": [
+    {
+     "l": "Surface",
+     "v": "226 à 228 pi² (21 m²) selon les studios"
+    },
+    {
+     "l": "Loyer",
+     "v": "1 350, 1 400 ou 1 450 $ selon le studio, hors frais éventuels"
+    },
+    {
+     "l": "Bail",
+     "v": "12 mois"
+    },
+    {
+     "l": "Meubles",
+     "v": "La fiche indique « meublé » et « logements meublés disponibles » : à confirmer"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Four et cuisinière, réfrigérateur, micro-ondes, lave-vaisselle"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Une, privée"
+    },
+    {
+     "l": "Laverie",
+     "v": "Dans le studio"
+    },
+    {
+     "l": "Immeuble",
+     "v": "Construit en 2022, ascenseur, salon commun, climatisation"
+    },
+    {
+     "l": "Stationnement",
+     "v": "À demander"
+    },
+    {
+     "l": "Animaux",
+     "v": "Chats et chiens acceptés"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Gestionnaire Sleepwell Property Management, sur Zumper"
+    },
+    {
+     "l": "Publiée",
+     "v": "Mise à jour vers la mi-décembre"
+    }
+   ],
+   "plus": [
+    "Immeuble récent avec ascenseur",
+    "Laveuse et sécheuse dans le studio",
+    "Géré par une société"
+   ],
+   "moins": [
+    "Très petit",
+    "Charges et frais non précisés",
+    "Meubles à confirmer"
+   ],
+   "ask": [
+    "Le studio à 1 350 $ est-il meublé ?",
+    "Que faut-il payer en plus : électricité, eau, internet ?",
+    "Date de disponibilité"
+   ],
+   "url": "https://www.zumper.com/apartment-buildings/p603010/86-hinton-avenue-north-hintonburg-ottawa-on",
+   "vu": "2026-12-23"
+  },
+  {
+   "id": "k1743528139",
+   "titre": "Studio neuf avec balcon, Orléans",
+   "prix": 1585,
+   "inclus": "internet et télé gratuits 12 mois ; autres charges à demander",
+   "toutInclus": false,
+   "meuble": true,
+   "dispo": "À demander",
+   "quartier": "Banlieue est, Orléans Centre ; quelques commerces et bus à proximité. Criminalité du secteur : faible.",
+   "sc": [
+    9,
+    5,
+    8.5,
+    4,
+    8
+   ],
+   "avis": "À visiter : le plus confortable dans un secteur sûr, si les charges ne font pas trop monter le prix.",
+   "details": [
+    {
+     "l": "Adresse",
+     "v": "1112, rue Maisonneuve, logement 304"
+    },
+    {
+     "l": "Surface",
+     "v": "Moins de 700 pi² (65 m²) selon Realtor.ca, exacte à demander"
+    },
+    {
+     "l": "Bail",
+     "v": "À demander"
+    },
+    {
+     "l": "Meubles",
+     "v": "Lit escamotable, causeuse, télévision, table à manger"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Moderne, comptoirs en quartz, électroménagers en inox"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Une, privée, moderne"
+    },
+    {
+     "l": "Laverie",
+     "v": "Dans le studio"
+    },
+    {
+     "l": "Extérieur",
+     "v": "Balcon privé"
+    },
+    {
+     "l": "À pied",
+     "v": "4 sur 10"
+    },
+    {
+     "l": "Transports",
+     "v": "4 sur 10"
+    },
+    {
+     "l": "Stationnement",
+     "v": "À demander"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Agence RE/MAX Hallmark, annonce MLS X13780084"
+    },
+    {
+     "l": "Publiée",
+     "v": "Vers le 16 décembre"
+    }
+   ],
+   "plus": [
+    "Secteur parmi les plus sûrs",
+    "Laverie et balcon privés",
+    "Internet et télé gratuits la première année",
+    "Agence immobilière"
+   ],
+   "moins": [
+    "Presque au maximum du budget",
+    "Charges non précisées",
+    "Loin du centre"
+   ],
+   "ask": [
+    "Chauffage, eau et électricité sont-ils compris ?",
+    "Durée du bail et date de disponibilité",
+    "Combien de temps en bus jusqu'au centre ?"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/304-1112-mainsonneuve-street-ottawa-ontario/1743528139",
+   "vu": "2026-12-23"
+  },
+  {
+   "id": "k1747133464",
+   "titre": "Studio avec entrée privée, chemin Albion",
+   "prix": 1550,
+   "inclus": "charges et stationnement ; internet à vérifier",
+   "toutInclus": true,
+   "meuble": true,
+   "dispo": "Tout de suite",
+   "quartier": "Secteur résidentiel calme au sud, près de Blossom Park ; peu de commerces à pied. Criminalité du secteur : moyenne.",
+   "sc": [
+    6.5,
+    4.5,
+    8,
+    5.5,
+    8
+   ],
+   "avis": "À visiter pour l'indépendance : entrée, cuisine et laverie privées, mais un peu cher pour un secteur éloigné.",
+   "details": [
+    {
+     "l": "Adresse",
+     "v": "3755, chemin Albion, logement 4"
+    },
+    {
+     "l": "Surface",
+     "v": "À demander"
+    },
+    {
+     "l": "Bail",
+     "v": "À demander"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Rénovée : cuisinière au gaz, lave-vaisselle, micro-ondes"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Privée, douche à l’italienne"
+    },
+    {
+     "l": "Laverie",
+     "v": "Dans le studio"
+    },
+    {
+     "l": "Entrée",
+     "v": "Privée, à l'arrière de la maison"
+    },
+    {
+     "l": "À pied",
+     "v": "3 sur 10"
+    },
+    {
+     "l": "Transports",
+     "v": "4 sur 10"
+    },
+    {
+     "l": "Stationnement",
+     "v": "Une place comprise"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Agence RE/MAX Hallmark, annonce MLS X14236720"
+    },
+    {
+     "l": "Publiée",
+     "v": "Vers le 9 décembre"
+    }
+   ],
+   "plus": [
+    "Charges comprises",
+    "Entrée et laverie privées",
+    "Vraie cuisine avec lave-vaisselle"
+   ],
+   "moins": [
+    "Peu de commerces à pied",
+    "Prix élevé pour le secteur",
+    "Surface non indiquée"
+   ],
+   "ask": [
+    "Internet compris ?",
+    "Surface et durée du bail",
+    "Liste des meubles fournis"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/4-3755-albion-road-ottawa-ontario/1747133464",
+   "vu": "2026-12-23"
+  },
+  {
+   "id": "k1736606995",
+   "titre": "456, avenue Bronson (Centretown Ouest)",
+   "prix": 1195,
+   "inclus": "charges à demander",
+   "toutInclus": false,
+   "meuble": true,
+   "dispo": "À demander",
+   "quartier": "En face du parc McNabb, près du quartier chinois ; commerces et bus à pied. Criminalité du secteur : élevée.",
+   "sc": [
+    3.5,
+    8.5,
+    7,
+    8.5,
+    7
+   ],
+   "avis": "Bon prix, bien équipé et très central, mais secteur moins sûr : passer voir la rue le soir avant de décider.",
+   "details": [
+    {
+     "l": "Surface",
+     "v": "Moins de 700 pi² (65 m²) selon Realtor.ca, exacte à demander"
+    },
+    {
+     "l": "Bail",
+     "v": "À demander"
+    },
+    {
+     "l": "Meubles",
+     "v": "Grand lit (queen), coin repas ou bureau, télé connectée"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Four et plaques de taille normale, frigo-congélateur, micro-ondes, cafetière, bouilloire"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Une, privée"
+    },
+    {
+     "l": "Laverie",
+     "v": "Non mentionnée"
+    },
+    {
+     "l": "À pied",
+     "v": "9 sur 10"
+    },
+    {
+     "l": "Transports",
+     "v": "8 sur 10"
+    },
+    {
+     "l": "Stationnement",
+     "v": "Non mentionné"
+    },
+    {
+     "l": "Animaux",
+     "v": "Acceptés"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Agence RE/MAX Hallmark, annonce MLS X12965940"
+    },
+    {
+     "l": "Publiée",
+     "v": "Vers le 22 décembre"
+    }
+   ],
+   "plus": [
+    "Loyer bas pour le centre",
+    "Vraie cuisine équipée",
+    "Tout à pied",
+    "Un autre logement au même prix dans l'immeuble"
+   ],
+   "moins": [
+    "Secteur parmi les plus touchés par la criminalité",
+    "Charges et laverie non précisées",
+    "Avenue passante"
+   ],
+   "ask": [
+    "Que faut-il payer en plus du loyer ?",
+    "Y a-t-il une laverie ?",
+    "Comment ferme l'entrée de l'immeuble ?"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/2-456-bronson-avenue-ottawa-ontario/1736606995",
+   "vu": "2026-12-23"
+  },
+  {
+   "id": "k1747399283",
+   "titre": "Studio en sous-sol, Trend-Arlington",
+   "prix": 975,
+   "inclus": "stationnement ; charges à demander",
+   "toutInclus": false,
+   "meuble": true,
+   "dispo": "1er janvier",
+   "quartier": "Quartier résidentiel ancien et très calme, à l'ouest ; peu de commerces à pied. Criminalité du secteur : moyenne.",
+   "sc": [
+    7.5,
+    3,
+    5,
+    9.5,
+    5
+   ],
+   "avis": "À vérifier : le loyer le plus bas de la liste, mais l'annonce dit très peu de choses. Ne rien payer avant une visite.",
+   "details": [
+    {
+     "l": "Surface",
+     "v": "600 pi² (56 m²) selon la fiche, sous-sol"
+    },
+    {
+     "l": "Bail",
+     "v": "Au mois"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Seul un réfrigérateur est mentionné"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Une"
+    },
+    {
+     "l": "Laverie",
+     "v": "Dans le logement selon la fiche"
+    },
+    {
+     "l": "Entrée",
+     "v": "À demander"
+    },
+    {
+     "l": "À pied",
+     "v": "2 sur 10"
+    },
+    {
+     "l": "Transports",
+     "v": "4 sur 10"
+    },
+    {
+     "l": "Stationnement",
+     "v": "Une place comprise"
+    },
+    {
+     "l": "Animaux",
+     "v": "Refusés"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Propriétaire, sur Kijiji depuis 2014"
+    },
+    {
+     "l": "Publiée",
+     "v": "Vers le 16 décembre"
+    }
+   ],
+   "plus": [
+    "Loyer très bas",
+    "Bail au mois, facile à quitter",
+    "Quartier calme, climatisation"
+   ],
+   "moins": [
+    "Annonce presque vide",
+    "Cuisine incertaine",
+    "Peu pratique sans voiture",
+    "Sous-sol"
+   ],
+   "ask": [
+    "Peut-on cuisiner dans le studio ?",
+    "Le studio est-il entièrement privé, avec sa propre entrée ?",
+    "Chauffage, électricité et internet sont-ils compris ?"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/executive-basement-suite/1747399283",
+   "vu": "2026-12-23"
   }
  ]
 }

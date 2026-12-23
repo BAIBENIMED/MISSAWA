@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22",
+ "maj": "2026-12-23",
  "debut": "2026-12-22",
  "items": [
   {
@@ -589,53 +589,6 @@
    "vu": "2026-12-22"
   },
   {
-   "id": "jb50973069",
-   "type": "emploi",
-   "titre": "Comptable junior",
-   "org": "Coventry Connections",
-   "salaire": "43 000 à 45 000 $ par an",
-   "lieu": "Ottawa, sur place",
-   "limite": "",
-   "sc": [
-    6,
-    6,
-    4,
-    7
-   ],
-   "avis": "Solution de secours pour une première expérience : salaire bas pour le profil.",
-   "details": [
-    {
-     "l": "Contrat",
-     "v": "Temps plein"
-    },
-    {
-     "l": "Début",
-     "v": "Dès que possible"
-    },
-    {
-     "l": "Missions",
-     "v": "Non affichées sur le Guichet-Emplois"
-    },
-    {
-     "l": "Publiée",
-     "v": "18 décembre 2026"
-    }
-   ],
-   "plus": [
-    "Poste débutant, plus accessible"
-   ],
-   "moins": [
-    "Salaire faible",
-    "Très peu d'informations"
-   ],
-   "ask": [
-    "Lire l'annonce complète sur Indeed",
-    "CV conseillé : Public Finance Analyst, en anglais"
-   ],
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973069",
-   "vu": "2026-12-22"
-  },
-  {
    "id": "vo1291495247",
    "type": "emploi",
    "titre": "Réceptionniste, centres de soins de longue durée",
@@ -780,6 +733,343 @@
    ],
    "url": "https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Customer-Service-Agent-ON-Ottawa%2C-ON/1291362047/",
    "vu": "2026-12-22"
+  },
+  {
+   "id": "gc2496365",
+   "type": "emploi",
+   "titre": "Analyste en planification et rapports TI",
+   "org": "Conseil national de recherches Canada (CNRC)",
+   "salaire": "86 503 à 108 068 $ par an, prime de bilinguisme de 800 $",
+   "lieu": "Ottawa ou un autre bureau du CNRC, hybride possible",
+   "limite": "2027-01-15",
+   "sc": [
+    8.5,
+    8,
+    9.5,
+    5
+   ],
+   "avis": "Très bonne cible : finances, indicateurs et tableaux de bord, ouverte aux résidents permanents. L'obstacle est l'expérience demandée dans un service informatique.",
+   "details": [
+    {
+     "l": "Contrat",
+     "v": "2 postes permanents (durée continue), niveau CS-2"
+    },
+    {
+     "l": "Missions",
+     "v": "Planification, analyse des données financières et des effectifs, indicateurs de rendement, tableaux de bord, rapports pour la direction"
+    },
+    {
+     "l": "Diplôme",
+     "v": "Baccalauréat en informatique, administration des affaires, administration publique ou domaine proche ; combinaison équivalente possible"
+    },
+    {
+     "l": "Expérience",
+     "v": "Environ 1 an dans chaque domaine demandé, en lien avec un service informatique"
+    },
+    {
+     "l": "Langues",
+     "v": "Bilingue obligatoire, niveau BBB/BBB"
+    },
+    {
+     "l": "Sécurité",
+     "v": "Cote de fiabilité, antécédents vérifiés sur 5 ans"
+    },
+    {
+     "l": "Admissibilité",
+     "v": "Préférence aux citoyens canadiens et aux résidents permanents"
+    },
+    {
+     "l": "Avantages",
+     "v": "Retraite, santé, dentaire, fermeture des bureaux fin décembre"
+    },
+    {
+     "l": "Numéro",
+     "v": "26062"
+    }
+   ],
+   "plus": [
+    "Analyse financière et tableaux de bord au cœur du poste",
+    "Résidents permanents dans le groupe prioritaire",
+    "Très bon salaire, poste permanent"
+   ],
+   "moins": [
+    "Expérience en milieu informatique demandée",
+    "Test de langue probable",
+    "La vérification sur 5 ans peut être longue"
+   ],
+   "ask": [
+    "Les projets de données ou de logiciel de gestion comptent-ils comme expérience TI ?",
+    "Demander l'équivalence du diplôme si besoin",
+    "CV conseillé : Data Analyst, en français, avec les tableaux de bord et le suivi budgétaire en tête"
+   ],
+   "url": "https://recruitment-recrutement.nrc-cnrc.gc.ca/job/Ottawa-Analyste-en-planification-et-rapport-TI-ON/609175817/",
+   "vu": "2026-12-23"
+  },
+  {
+   "id": "cv371228",
+   "type": "emploi",
+   "titre": "Adjointe administrative principale bilingue",
+   "org": "Congrès du travail du Canada",
+   "salaire": "75 948 $ par an, semaine de 4 jours (30 h)",
+   "lieu": "Ottawa, au bureau",
+   "limite": "2027-01-04",
+   "sc": [
+    7.5,
+    8,
+    8.5,
+    6
+   ],
+   "avis": "À envoyer rapidement : bilingue, très bien payé, et 2 à 3 ans d'expérience suffisent. C'est un contrat d'environ 6 mois.",
+   "details": [
+    {
+     "l": "Contrat",
+     "v": "Temporaire, environ 6 mois, temps plein, syndiqué"
+    },
+    {
+     "l": "Service",
+     "v": "Action politique et communications"
+    },
+    {
+     "l": "Missions",
+     "v": "Réunions et comités, conférences, voyages, courrier, rapports, relecture, classement, notes de réunion"
+    },
+    {
+     "l": "Expérience",
+     "v": "2 à 3 ans, avec des études postsecondaires en administration"
+    },
+    {
+     "l": "Langues",
+     "v": "Français et anglais courants, à l'oral et à l'écrit"
+    },
+    {
+     "l": "Outils",
+     "v": "Microsoft 365, Teams, Acrobat ; WordPress et InDesign sont un atout"
+    },
+    {
+     "l": "Avantages",
+     "v": "Santé, vue, dentaire, retraite, stationnement gratuit"
+    },
+    {
+     "l": "Pour postuler",
+     "v": "Par courriel, en anglais, concours no 286, adresse dans l'annonce"
+    }
+   ],
+   "plus": [
+    "Le bilinguisme est exigé",
+    "Organisation de réunions et de conférences",
+    "30 heures par semaine"
+   ],
+   "moins": [
+    "Contrat court",
+    "Date limite le 4 janvier, pendant les fêtes",
+    "Mise en page et relecture dans les deux langues"
+   ],
+   "ask": [
+    "Le contrat peut-il être prolongé ?",
+    "Même employeur que l'offre de comptes fournisseurs : on peut envoyer les deux",
+    "CV conseillé : Administrative Officer, en anglais"
+   ],
+   "url": "https://www.charityvillage.com/job/bilingual-senior-administrative-assistant-371228",
+   "vu": "2026-12-23"
+  },
+  {
+   "id": "vo1291891147",
+   "type": "emploi",
+   "titre": "Commis administrative de programme, services du logement",
+   "org": "Ville d'Ottawa",
+   "salaire": "56 635 à 66 266 $ par an (taux 2024)",
+   "lieu": "100, promenade Constellation, Nepean (Ottawa)",
+   "limite": "2027-01-08",
+   "sc": [
+    7.5,
+    8,
+    8,
+    6.5
+   ],
+   "avis": "Très bonne cible : poste permanent et bilingue à la Ville, avec 3 ans d'expérience sans domaine imposé.",
+   "details": [
+    {
+     "l": "Contrat",
+     "v": "1 poste permanent à temps plein, syndiqué (SCFP 503)"
+    },
+    {
+     "l": "Horaires",
+     "v": "35 heures par semaine"
+    },
+    {
+     "l": "Missions",
+     "v": "Saisie, classement, recherche de documents, réunions et consultations publiques, réponses au public, préparation de dossiers"
+    },
+    {
+     "l": "Expérience",
+     "v": "3 ans au minimum"
+    },
+    {
+     "l": "Diplôme",
+     "v": "12e année (fin du secondaire)"
+    },
+    {
+     "l": "Langues",
+     "v": "Français et anglais exigés dès l'embauche : oral, lecture, écriture"
+    },
+    {
+     "l": "Outils",
+     "v": "Word, Excel, Access, frappe de 50 mots par minute"
+    },
+    {
+     "l": "Salaire de départ",
+     "v": "Peut commencer à 95 % du taux"
+    },
+    {
+     "l": "Numéro du concours",
+     "v": "24088"
+    }
+   ],
+   "plus": [
+    "Poste permanent dans le secteur public",
+    "Le français et l’anglais sont exigés",
+    "Domaine d'expérience non précisé"
+   ],
+   "moins": [
+    "Sous le niveau d'études du profil",
+    "Vitesse de frappe demandée",
+    "Un seul poste"
+   ],
+   "ask": [
+    "L'expérience acquise à l'étranger est-elle prise en compte ?",
+    "Y a-t-il un test de langue et de frappe ?",
+    "CV conseillé : Agente administrative"
+   ],
+   "url": "https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Program-Administrative-Clerk-ON-Ottawa%2C-ON/1291891147/",
+   "vu": "2026-12-23"
+  },
+  {
+   "id": "v-csf-soutien-scolaire",
+   "type": "benevolat",
+   "titre": "Soutien scolaire en français : lecture, maths ou devoirs",
+   "org": "Centre de services à la famille (CSF)",
+   "salaire": "Bénévole, environ 1 heure par semaine",
+   "lieu": "Ottawa, lieu exact à demander",
+   "limite": "2027-06-21",
+   "sc": [
+    7.5,
+    9.5,
+    6.5,
+    9
+   ],
+   "avis": "Facile à commencer et en français, avec un programme de mathématiques au choix.",
+   "details": [
+    {
+     "l": "Mission",
+     "v": "Accompagner un élève ou un petit groupe de l'élémentaire"
+    },
+    {
+     "l": "Programmes",
+     "v": "Lecture (Grands-parents à l’écoute), mathématiques (Croisée ABC) ou devoirs (Allô-pédago!)"
+    },
+    {
+     "l": "Durée",
+     "v": "6 mois à un an, pendant l’année scolaire"
+    },
+    {
+     "l": "Exigences",
+     "v": "18 ans et plus, aisance en français, patience, régularité ; diplôme d'enseignement non demandé"
+    },
+    {
+     "l": "Encadrement",
+     "v": "Par l'équipe du centre"
+    },
+    {
+     "l": "Vérification",
+     "v": "Casier judiciaire : à demander"
+    },
+    {
+     "l": "Pour postuler",
+     "v": "Compte Bénévoles Ottawa à créer"
+    }
+   ],
+   "plus": [
+    "Tout se passe en français",
+    "Une heure par semaine seulement",
+    "Utile pour viser le tutorat ou la suppléance"
+   ],
+   "moins": [
+    "Peu de pratique de l'anglais",
+    "Présence régulière demandée"
+   ],
+   "ask": [
+    "Où et à quelle heure ont lieu les séances ?",
+    "Peut-on choisir le programme de mathématiques ?",
+    "CV conseillé : Enseignante, en français"
+   ],
+   "url": "https://volunteerottawa.ca/volunteer-job/appel-a-benevolat-programme-daccompagnement-en-lecture-grands-parents-a-lecoute/",
+   "vu": "2026-12-23"
+  },
+  {
+   "id": "cv378014",
+   "type": "benevolat",
+   "titre": "Conseillère en finance et financement, en ligne",
+   "org": "Cuso International, avec Africa Development Network",
+   "salaire": "Bénévole, temps partiel, par modules de 3 heures",
+   "lieu": "En ligne",
+   "limite": "2027-02-20",
+   "sc": [
+    8,
+    8.5,
+    7.5,
+    5
+   ],
+   "avis": "Très valorisant en finance et bilingue, mais on demande 5 ans d'expérience et une bonne connaissance des aides aux entreprises.",
+   "details": [
+    {
+     "l": "Mission",
+     "v": "Animer des ateliers et conseiller des entrepreneurs : budget, trésorerie, financement, prix à l’export"
+    },
+    {
+     "l": "Début",
+     "v": "Janvier ou février 2027"
+    },
+    {
+     "l": "Modules",
+     "v": "5 modules au choix, de 3 heures chacun ; inutile de tout maîtriser"
+    },
+    {
+     "l": "Langues",
+     "v": "Français et anglais obligatoires, évalués pendant l'entretien"
+    },
+    {
+     "l": "Diplôme",
+     "v": "Diplôme en finance, comptabilité ou gestion, titre CPA ou expérience équivalente"
+    },
+    {
+     "l": "Expérience",
+     "v": "Au moins 5 ans en finance ou conseil financier dans le texte ; la fiche dit 3 à 5 ans"
+    },
+    {
+     "l": "Admissibilité",
+     "v": "Résidents permanents acceptés"
+    },
+    {
+     "l": "Dossier",
+     "v": "2 références professionnelles"
+    }
+   ],
+   "plus": [
+    "Diplôme de finance accepté sans titre CPA",
+    "À distance et par petits modules",
+    "Premier réseau professionnel au Canada"
+   ],
+   "moins": [
+    "5 ans d'expérience demandés",
+    "Certains modules demandent de connaître les impôts et les aides de l’Ontario"
+   ],
+   "ask": [
+    "Peut-on prendre seulement le module sur la finance de l’entrepreneur ?",
+    "Une formation est-elle prévue ?",
+    "CV conseillé : Finances publiques ou Public Finance Analyst"
+   ],
+   "url": "https://www.charityvillage.com/job/finance-funding-and-taxation-advisor-e-volunteer-378014",
+   "vu": "2026-12-23"
   }
  ]
 }
