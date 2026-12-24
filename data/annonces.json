@@ -1,87 +1,100 @@
 {
- "maj": "2026-12-23",
+ "maj": "2026-12-24",
  "debut": "2026-12-22",
  "items": [
   {
-   "id": "k1747590452",
-   "titre": "Studio rénové, Vieil Ottawa-Est",
-   "prix": 1300,
-   "inclus": "tout, avec internet",
+   "id": "k1747211114",
+   "titre": "Studio avec entrée privée, Whitehaven",
+   "prix": 1225,
+   "inclus": "tout, avec internet et stationnement",
    "toutInclus": true,
    "meuble": true,
-   "dispo": "1er janvier ou avant",
-   "quartier": "Rue résidentielle calme. Épiceries à pied, bus à 2 rues. Criminalité du secteur : moyenne.",
+   "dispo": "1er janvier",
+   "quartier": "Quartier résidentiel de l'ouest, près du centre commercial Bayshore et d'Ikea ; bus proche, station Pinecrest à environ 900 m. Criminalité du secteur : moyenne.",
    "sc": [
     7,
-    7.5,
+    5.5,
     6,
-    8,
-    8.5
+    9,
+    8
    ],
-   "avis": "À visiter en premier : le meilleur équilibre entre calme, commerces, transports et prix.",
+   "avis": "À visiter vite : entrée, salle de bain et coin cuisine privés, tout compris, à un bon prix. Le studio est petit.",
    "details": [
     {
      "l": "Surface",
-     "v": "285 pi² (26 m²), sous-sol rénové et lumineux"
+     "v": "237 pi² (22 m²), sous-sol de plain-pied avec le jardin"
     },
     {
      "l": "Bail",
-     "v": "Un an, ou au mois"
+     "v": "Un an ; premier et dernier mois à payer au départ"
+    },
+    {
+     "l": "Meubles",
+     "v": "Tous les meubles visibles sur les photos"
     },
     {
      "l": "Cuisine",
-     "v": "Kitchenette : petit frigo, micro-ondes, plaque à deux feux, grand four grille-pain, congélateur partagé"
+     "v": "Plaque à induction, micro-ondes, grille-pain, réfrigérateur ; pas de four mentionné"
     },
     {
      "l": "Salle de bain",
-     "v": "Privée, avec douche"
+     "v": "Privée"
     },
     {
      "l": "Laverie",
-     "v": "Dans la maison, partagée, incluse"
+     "v": "Partagée, au même niveau, comprise"
     },
     {
      "l": "Entrée",
-     "v": "Semi-privée, sur le côté de la maison"
+     "v": "Privée et séparée"
     },
     {
      "l": "À pied",
-     "v": "7 sur 10 : courses souvent possibles à pied"
+     "v": "3 sur 10 : peu de commerces à pied"
     },
     {
      "l": "Transports",
-     "v": "8 sur 10 : ligne fréquente à proximité"
+     "v": "6 sur 10 : bus 82 à 50 m, arrêt du chemin Richmond à 495 m"
     },
     {
-     "l": "Repères",
-     "v": "Université Saint-Paul à 2 rues, Université d'Ottawa à 2 km"
+     "l": "Stationnement",
+     "v": "Une place comprise"
+    },
+    {
+     "l": "Animaux",
+     "v": "Refusés"
+    },
+    {
+     "l": "Conditions",
+     "v": "Une seule personne, non-fumeur, bon dossier de crédit demandé"
     },
     {
      "l": "Annonceur",
-     "v": "Propriétaire, noté 5 sur 5 (9 avis)"
+     "v": "Propriétaire, sur Kijiji depuis 2009"
     },
     {
      "l": "Publiée",
-     "v": "Vers le 17 décembre"
+     "v": "Vers le 10 décembre"
     }
    ],
    "plus": [
-    "Tout est compris, aucune facture en plus",
-    "Location au mois possible, pratique pour commencer",
-    "Cour partagée"
+    "Tout est compris, même le stationnement et la climatisation",
+    "Entrée privée, aucune cuisine partagée",
+    "Annonce précise, propriétaire présent depuis longtemps sur Kijiji"
    ],
    "moins": [
+    "Petit",
     "Sous-sol",
-    "Enfants dans la maison, un peu de bruit",
-    "Les propriétaires passent par l'escalier d'entrée",
-    "Pas de stationnement"
+    "Peu de commerces à pied",
+    "Dossier de crédit demandé"
    ],
    "ask": [
-    "Photos des nouveaux meubles : ils sont en cours de remplacement",
-    "La porte du studio ferme-t-elle à clé ?"
+    "Quelles garanties sont acceptées sans historique de crédit au Canada ?",
+    "Avec qui partage-t-on la laverie ?",
+    "Le studio est-il toujours libre au 1er janvier ?"
    ],
-   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/bright-furnished-basement-studio-in-central-location-inclusive/1747590452",
-   "vu": "2026-12-22"
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/furnished-walkout-basement-studio-1225-jan-1/1747211114",
+   "vu": "2026-12-24"
   },
   {
    "id": "k1745579311",
@@ -228,7 +241,7 @@
     },
     {
      "l": "Publiée",
-     "v": "Vers le 19 décembre"
+     "v": "Vers le 19 décembre, remise en avant le 24 décembre"
     }
    ],
    "plus": [
@@ -723,85 +736,6 @@
    "vu": "2026-12-22"
   },
   {
-   "id": "k1747310926",
-   "titre": "Rue Preston (Petite Italie)",
-   "prix": 1575,
-   "inclus": "chauffage, eau et électricité, sans internet",
-   "toutInclus": true,
-   "meuble": true,
-   "dispo": "1er janvier",
-   "quartier": "Restaurants, commerces et transports à pied, près du lac Dow. Criminalité du secteur : élevée.",
-   "sc": [
-    3,
-    8.5,
-    7.5,
-    5,
-    6.5
-   ],
-   "avis": "Agréable et central, mais cher et dans un secteur moins sûr sur le papier.",
-   "details": [
-    {
-     "l": "Surface",
-     "v": "356 pi² (33 m²)"
-    },
-    {
-     "l": "Bail",
-     "v": "Reprise de bail jusqu'au 31 juillet 2027"
-    },
-    {
-     "l": "Cuisine",
-     "v": "Privée, four et cuisinière"
-    },
-    {
-     "l": "Salle de bain",
-     "v": "Privée"
-    },
-    {
-     "l": "Laverie",
-     "v": "Aucune sur place"
-    },
-    {
-     "l": "Extérieur",
-     "v": "Accès à la cour"
-    },
-    {
-     "l": "À pied",
-     "v": "9 sur 10"
-    },
-    {
-     "l": "Transports",
-     "v": "8 sur 10"
-    },
-    {
-     "l": "Animaux",
-     "v": "Acceptés"
-    },
-    {
-     "l": "Annonceur",
-     "v": "Locataire actuel"
-    },
-    {
-     "l": "Publiée",
-     "v": "Vers le 15 décembre"
-    }
-   ],
-   "plus": [
-    "Entièrement privé",
-    "Tout à pied"
-   ],
-   "moins": [
-    "Le plus cher de la liste",
-    "Pas de laverie",
-    "Internet en plus"
-   ],
-   "ask": [
-    "Accord écrit du propriétaire pour la reprise du bail",
-    "Où est la laverie la plus proche ?"
-   ],
-   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/furnished-studio-in-little-italy-lease-takeover/1747310926",
-   "vu": "2026-12-22"
-  },
-  {
    "id": "z603010",
    "titre": "86, avenue Hinton Nord (Hintonburg)",
    "prix": 1350,
@@ -1232,6 +1166,95 @@
    ],
    "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/executive-basement-suite/1747399283",
    "vu": "2026-12-23"
+  },
+  {
+   "id": "k1747828231",
+   "titre": "Studio en sous-sol, Basse-Ville",
+   "prix": 1250,
+   "inclus": "tout, avec internet",
+   "toutInclus": true,
+   "meuble": true,
+   "dispo": "1er février, ou dès le 15 janvier",
+   "quartier": "Près de l'Université d'Ottawa, du marché By et des grandes lignes de bus. Criminalité du secteur : élevée.",
+   "sc": [
+    4,
+    8.5,
+    5,
+    8.5,
+    7
+   ],
+   "avis": "À vérifier : bon prix au centre et bail au mois, pratique pour commencer, mais secteur moins sûr et entrée partagée.",
+   "details": [
+    {
+     "l": "Surface",
+     "v": "400 pi² (37 m²), sous-sol"
+    },
+    {
+     "l": "Bail",
+     "v": "Au mois"
+    },
+    {
+     "l": "Meubles",
+     "v": "Grand lit (queen), canapé, télévision"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Plaque chauffante et petit frigo seulement"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Une ; vérifier qu'elle est privée"
+    },
+    {
+     "l": "Laverie",
+     "v": "Dans l'immeuble"
+    },
+    {
+     "l": "Entrée",
+     "v": "Porte d'entrée partagée, puis escalier direct vers le studio"
+    },
+    {
+     "l": "À pied",
+     "v": "9 sur 10"
+    },
+    {
+     "l": "Transports",
+     "v": "8 sur 10"
+    },
+    {
+     "l": "Stationnement",
+     "v": "Non compris"
+    },
+    {
+     "l": "Animaux",
+     "v": "Refusés"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Propriétaire, noté 5 sur 5 (2 avis)"
+    },
+    {
+     "l": "Publiée",
+     "v": "Le 23 décembre"
+    }
+   ],
+   "plus": [
+    "Tout compris, avec climatisation",
+    "Bail au mois, facile à quitter",
+    "Commerces et bus à pied"
+   ],
+   "moins": [
+    "Secteur parmi les plus touchés par la criminalité",
+    "Entrée partagée et sous-sol",
+    "Cuisine très simple"
+   ],
+   "ask": [
+    "La porte du studio ferme-t-elle à clé ?",
+    "La salle de bain est-elle privée ?",
+    "Adresse exacte, pour voir la rue le soir"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/furnished-studio-apartment/1747828231",
+   "vu": "2026-12-24"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23",
+ "maj": "2026-12-24",
  "debut": "2026-12-22",
  "items": [
   {
@@ -533,62 +533,6 @@
    "vu": "2026-12-22"
   },
   {
-   "id": "cv377654",
-   "type": "benevolat",
-   "titre": "Membre du conseil, profil finances",
-   "org": "Interval House of Ottawa",
-   "salaire": "Bénévole, 5 à 10 heures par mois",
-   "lieu": "Ottawa, hybride",
-   "limite": "2027-01-15",
-   "sc": [
-    6.5,
-    6,
-    8.5,
-    4.5
-   ],
-   "avis": "Belle carte de visite, mais engagement long et expertise comptable demandée.",
-   "details": [
-    {
-     "l": "Mission",
-     "v": "Siéger au conseil d'une maison d'hébergement pour victimes de violence"
-    },
-    {
-     "l": "Engagement",
-     "v": "2 ans au minimum, un comité"
-    },
-    {
-     "l": "Profil",
-     "v": "Expertise en comptabilité"
-    },
-    {
-     "l": "Entretien",
-     "v": "En mai"
-    },
-    {
-     "l": "Langue",
-     "v": "Annonce en anglais"
-    },
-    {
-     "l": "Dossier",
-     "v": "CV, lettre et trois questions"
-    }
-   ],
-   "plus": [
-    "Réseau et responsabilité",
-    "Expérience de conseil non obligatoire"
-   ],
-   "moins": [
-    "Deux ans minimum",
-    "Réponse tardive",
-    "Normes comptables canadiennes à connaître"
-   ],
-   "ask": [
-    "Un profil finance suffit-il sans titre comptable ?"
-   ],
-   "url": "https://www.charityvillage.com/job/board-directors-finance-377654",
-   "vu": "2026-12-22"
-  },
-  {
    "id": "vo1291495247",
    "type": "emploi",
    "titre": "Réceptionniste, centres de soins de longue durée",
@@ -657,81 +601,6 @@
     "CV conseillé : Agente administrative ou Administrative Officer"
    ],
    "url": "https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-ReceptionistClerk-CAS-Pool-ON-Ottawa%2C-ON/1291495247/",
-   "vu": "2026-12-22"
-  },
-  {
-   "id": "vo1291362047",
-   "type": "emploi",
-   "titre": "Agente du service à la clientèle, ServiceOttawa",
-   "org": "Ville d’Ottawa",
-   "salaire": "61 663 à 72 158 $ par an (taux 2024)",
-   "lieu": "Ottawa, plusieurs centres de services",
-   "limite": "2026-12-31",
-   "sc": [
-    5,
-    8,
-    8.5,
-    5
-   ],
-   "avis": "Très bon poste bilingue, mais les 3 ans de service à la clientèle demandés sont l’obstacle : à tenter si le dossier peut partir avant le 31 décembre.",
-   "details": [
-    {
-     "l": "Contrat",
-     "v": "Plusieurs postes à temps plein, permanents ou temporaires (jusqu’à 1 an)"
-    },
-    {
-     "l": "Horaires",
-     "v": "35 heures par semaine"
-    },
-    {
-     "l": "Missions",
-     "v": "Renseigner le public au comptoir, par téléphone et par écrit ; paiements, permis, contraventions de stationnement"
-    },
-    {
-     "l": "Expérience",
-     "v": "3 ans au minimum en service à la clientèle (comptoir ou centre d’appels)"
-    },
-    {
-     "l": "Diplôme",
-     "v": "12e année ; des études en service à la clientèle sont un atout"
-    },
-    {
-     "l": "Langues",
-     "v": "Français et anglais exigés dès l’embauche, à l’oral et à l’écrit"
-    },
-    {
-     "l": "Outils",
-     "v": "MS Office, logiciels de la Ville, SAP"
-    },
-    {
-     "l": "Vérification",
-     "v": "Casier judiciaire (niveau 2)"
-    },
-    {
-     "l": "Salaire de départ",
-     "v": "Peut commencer à 95 % du taux"
-    },
-    {
-     "l": "Numéro du concours",
-     "v": "23052"
-    }
-   ],
-   "plus": [
-    "Le bilinguisme français-anglais est exigé : un vrai avantage",
-    "Postes permanents et temps plein",
-    "Salaire solide dans le secteur public"
-   ],
-   "moins": [
-    "3 ans de service à la clientèle demandés",
-    "Il faut postuler pendant les fêtes",
-    "Liste de candidats classée par ancienneté"
-   ],
-   "ask": [
-    "L’expérience d’accueil et de relations avec des partenaires est-elle acceptée ?",
-    "Faut-il passer un test de langue ?",
-    "CV conseillé : Agente administrative, avec le contact avec le public en tête"
-   ],
-   "url": "https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Customer-Service-Agent-ON-Ottawa%2C-ON/1291362047/",
    "vu": "2026-12-22"
   },
   {
@@ -1070,6 +939,207 @@
    ],
    "url": "https://www.charityvillage.com/job/finance-funding-and-taxation-advisor-e-volunteer-378014",
    "vu": "2026-12-23"
+  },
+  {
+   "id": "gc2496357",
+   "type": "emploi",
+   "titre": "Analyste en gestion de portefeuille TI",
+   "org": "Conseil national de recherches Canada (CNRC)",
+   "salaire": "86 503 à 108 068 $ par an",
+   "lieu": "Ottawa, hybride possible",
+   "limite": "2027-01-15",
+   "sc": [
+    7.5,
+    8,
+    9.5,
+    4.5
+   ],
+   "avis": "À tenter avec l'autre offre du CNRC : tableaux de bord, budget et rapports, très bon salaire. L'obstacle est l'expérience demandée en projets informatiques.",
+   "details": [
+    {
+     "l": "Contrat",
+     "v": "2 postes permanents (durée continue), niveau CS-2"
+    },
+    {
+     "l": "Missions",
+     "v": "Suivi des projets, tableaux de bord et rapports, budget, contrats et achats, amélioration des méthodes"
+    },
+    {
+     "l": "Diplôme",
+     "v": "Baccalauréat en informatique, administration des affaires, administration publique ou domaine proche ; combinaison équivalente possible"
+    },
+    {
+     "l": "Expérience",
+     "v": "Environ 1 an dans chaque domaine : portefeuille de projets TI, contrats, outils de suivi, analyses, indicateurs"
+    },
+    {
+     "l": "Langues",
+     "v": "Bilingue obligatoire, niveau BBB/BBB"
+    },
+    {
+     "l": "Sécurité",
+     "v": "Cote de fiabilité, antécédents vérifiés sur 5 ans"
+    },
+    {
+     "l": "Admissibilité",
+     "v": "À vérifier dans l'annonce complète"
+    },
+    {
+     "l": "Numéro",
+     "v": "26621"
+    }
+   ],
+   "plus": [
+    "Tableaux de bord et suivi budgétaire",
+    "Le français et l'anglais sont exigés",
+    "Poste permanent, très bon salaire"
+   ],
+   "moins": [
+    "Expérience de projets informatiques demandée",
+    "Achats et contrats à connaître",
+    "La vérification sur 5 ans peut être longue"
+   ],
+   "ask": [
+    "Les projets de logiciel de gestion comptent-ils comme expérience TI ?",
+    "Peut-on postuler aux deux offres du CNRC ?",
+    "CV conseillé : Data Analyst, en français"
+   ],
+   "url": "https://recruitment-recrutement.nrc-cnrc.gc.ca/job/Ottawa-Analyste-en-gestion-de-portefeuille-TI-ON/609174617/",
+   "vu": "2026-12-24"
+  },
+  {
+   "id": "gc2494144",
+   "type": "emploi",
+   "titre": "Adjointe, Programmes",
+   "org": "Musée des sciences et de la technologie du Canada (Ingenium)",
+   "salaire": "61 805 à 75 206 $ par an",
+   "lieu": "Ottawa",
+   "limite": "2026-12-29",
+   "sc": [
+    7,
+    8,
+    7.5,
+    5.5
+   ],
+   "avis": "Urgent : poste bilingue et bien payé, à envoyer avant le 29 décembre. Lire d'abord l'annonce complète, car ses exigences n'ont pas pu être vérifiées.",
+   "details": [
+    {
+     "l": "Contrat",
+     "v": "Temps plein, temporaire de plus de 6 mois"
+    },
+    {
+     "l": "Missions",
+     "v": "Non affichées pendant la vérification : lire l'annonce complète"
+    },
+    {
+     "l": "Expérience",
+     "v": "À vérifier"
+    },
+    {
+     "l": "Diplôme",
+     "v": "À vérifier"
+    },
+    {
+     "l": "Langues",
+     "v": "Bilingue obligatoire"
+    },
+    {
+     "l": "Sécurité",
+     "v": "À vérifier"
+    },
+    {
+     "l": "Admissibilité",
+     "v": "À vérifier"
+    },
+    {
+     "l": "Pour postuler",
+     "v": "Page de recrutement d'Ingenium, depuis le lien Emplois GC"
+    }
+   ],
+   "plus": [
+    "Le bilinguisme est exigé",
+    "Bon salaire affiché",
+    "Musée national"
+   ],
+   "moins": [
+    "Date limite le 29 décembre, pendant les fêtes",
+    "Missions et exigences non vérifiées",
+    "Contrat temporaire"
+   ],
+   "ask": [
+    "Durée exacte du contrat",
+    "Les résidents permanents sont-ils acceptés ?",
+    "CV conseillé : Agente administrative"
+   ],
+   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2494144",
+   "vu": "2026-12-24"
+  },
+  {
+   "id": "v-odyssey-conseil",
+   "type": "benevolat",
+   "titre": "Membre du conseil, finances ou trésorerie",
+   "org": "Odyssey Theatre",
+   "salaire": "Bénévole, 5 places",
+   "lieu": "Ottawa",
+   "limite": "2027-01-31",
+   "sc": [
+    7.5,
+    6,
+    8,
+    7
+   ],
+   "avis": "Bon choix pour se faire un réseau : profil finances recherché, sans titre comptable demandé, et nouveaux arrivants bienvenus.",
+   "details": [
+    {
+     "l": "Mission",
+     "v": "Participer aux décisions d'une compagnie de théâtre professionnelle de 40 ans ; une place de future trésorière est prévue"
+    },
+    {
+     "l": "Durée",
+     "v": "Plus d'un an"
+    },
+    {
+     "l": "Profils recherchés",
+     "v": "Finance et comptabilité, ressources humaines, partenariats, gouvernance, patrimoine"
+    },
+    {
+     "l": "Expérience",
+     "v": "Expérience de conseil ou de gestion : un atout"
+    },
+    {
+     "l": "Langue",
+     "v": "Annonce en anglais"
+    },
+    {
+     "l": "Rencontres",
+     "v": "En janvier 2027"
+    },
+    {
+     "l": "Réponse",
+     "v": "2 à 3 semaines"
+    },
+    {
+     "l": "Pour postuler",
+     "v": "CV et lettre par courriel, adresse dans l'annonce"
+    }
+   ],
+   "plus": [
+    "La finance fait partie des profils recherchés",
+    "Annonce ouverte aux nouveaux arrivants",
+    "Réseau professionnel local"
+   ],
+   "moins": [
+    "Engagement de plus d'un an",
+    "Aide à la collecte de fonds attendue",
+    "Nombre d'heures non précisé"
+   ],
+   "ask": [
+    "Combien de réunions et d'heures par mois ?",
+    "Que fait exactement la trésorière ?",
+    "CV conseillé : Public Finance Analyst, en anglais"
+   ],
+   "url": "https://volunteerottawa.ca/volunteer-job/volunteer-board-of-directors-odyssey-theatre-multiple-roles/",
+   "vu": "2026-12-24"
   }
  ]
 }
