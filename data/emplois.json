@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24",
+ "maj": "2026-12-25",
  "debut": "2026-12-22",
  "items": [
   {
@@ -468,139 +468,6 @@
     "CV conseillé : Data Analyst, en anglais"
    ],
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50903146",
-   "vu": "2026-12-22"
-  },
-  {
-   "id": "cv372374",
-   "type": "emploi",
-   "titre": "Commis aux comptes fournisseurs",
-   "org": "Congrès du travail du Canada",
-   "salaire": "70 979 $ par an, semaine de 4 jours (30 h)",
-   "lieu": "Ottawa, au bureau",
-   "limite": "2027-01-04",
-   "sc": [
-    6,
-    7,
-    9,
-    5
-   ],
-   "avis": "Conditions excellentes. Atout : l'annonce cite Sage.",
-   "details": [
-    {
-     "l": "Contrat",
-     "v": "Contrat à temps plein, syndiqué"
-    },
-    {
-     "l": "Missions",
-     "v": "Notes de frais, cartes de crédit, comptes fournisseurs, virements internationaux, fin de mois"
-    },
-    {
-     "l": "Expérience",
-     "v": "3 à 5 ans en administration et comptabilité, équivalences étudiées"
-    },
-    {
-     "l": "Outils",
-     "v": "MS Office, Sage ou Accpac"
-    },
-    {
-     "l": "Langues",
-     "v": "Anglais exigé, français un atout"
-    },
-    {
-     "l": "Avantages",
-     "v": "Santé, dentaire, retraite, stationnement gratuit"
-    },
-    {
-     "l": "Pour postuler",
-     "v": "Par courriel, concours no 290, adresse dans l'annonce"
-    }
-   ],
-   "plus": [
-    "30 heures par semaine",
-    "Sage est cité",
-    "Français apprécié"
-   ],
-   "moins": [
-    "Expérience de paie demandée",
-    "Poste sous le niveau du profil",
-    "Durée du contrat non précisée"
-   ],
-   "ask": [
-    "Durée du contrat",
-    "CV conseillé : Public Finance Analyst, en anglais, avec Sage X3 mis en avant"
-   ],
-   "url": "https://www.charityvillage.com/job/accounts-payable-clerk-372374",
-   "vu": "2026-12-22"
-  },
-  {
-   "id": "vo1291495247",
-   "type": "emploi",
-   "titre": "Réceptionniste, centres de soins de longue durée",
-   "org": "Ville d’Ottawa",
-   "salaire": "29,74 à 34,80 $ de l’heure (taux 2024), travail occasionnel",
-   "lieu": "Ottawa, quatre centres : Champlain, Carleton Lodge, Peter D. Clark, Garry J. Armstrong",
-   "limite": "2027-02-25",
-   "sc": [
-    6,
-    7.5,
-    6.5,
-    7.5
-   ],
-   "avis": "Bonne porte d’entrée à la Ville d’Ottawa : peu d’expérience demandée et du temps pour postuler, mais des heures non garanties.",
-   "details": [
-    {
-     "l": "Contrat",
-     "v": "Plusieurs postes occasionnels, sur appel, syndiqués (SCFP 503)"
-    },
-    {
-     "l": "Missions",
-     "v": "Accueil, téléphone, saisie de textes, fermeture des bureaux, attention à la sécurité des résidents"
-    },
-    {
-     "l": "Expérience",
-     "v": "1 an au minimum dans un travail semblable"
-    },
-    {
-     "l": "Diplôme",
-     "v": "12e année (fin du secondaire)"
-    },
-    {
-     "l": "Langues",
-     "v": "Selon le centre : anglais seul, français seul ou les deux"
-    },
-    {
-     "l": "Outils",
-     "v": "Word, Excel, courriel, frappe de 40 à 60 mots par minute"
-    },
-    {
-     "l": "Vérification",
-     "v": "Casier judiciaire, secteur vulnérable (niveau 3)"
-    },
-    {
-     "l": "Salaire de départ",
-     "v": "Peut commencer à 95 % du taux"
-    },
-    {
-     "l": "Numéro du concours",
-     "v": "23409"
-    }
-   ],
-   "plus": [
-    "Certains postes demandent le français",
-    "Un an d’expérience suffit",
-    "Employeur public et bon taux horaire"
-   ],
-   "moins": [
-    "Pas d’horaire garanti",
-    "Poste sous le niveau d’études du profil",
-    "Travail en soirée possible"
-   ],
-   "ask": [
-    "Combien d’heures par semaine en moyenne ?",
-    "Quel centre demande le français ?",
-    "CV conseillé : Agente administrative ou Administrative Officer"
-   ],
-   "url": "https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-ReceptionistClerk-CAS-Pool-ON-Ottawa%2C-ON/1291495247/",
    "vu": "2026-12-22"
   },
   {
@@ -1140,6 +1007,158 @@
    ],
    "url": "https://volunteerottawa.ca/volunteer-job/volunteer-board-of-directors-odyssey-theatre-multiple-roles/",
    "vu": "2026-12-24"
+  },
+  {
+   "id": "gc2497186",
+   "type": "emploi",
+   "titre": "Chargée de programme, Gouvernance",
+   "org": "Conseil canadien des normes (CCN)",
+   "salaire": "90 100 à 112 500 $ par an",
+   "lieu": "Ottawa, 55, rue Metcalfe",
+   "limite": "2027-01-14",
+   "sc": [
+    9,
+    9,
+    9,
+    5
+   ],
+   "avis": "À postuler en priorité : relations internationales, notes d'analyse et partenaires, ouvert aux résidents permanents. La concurrence sera forte.",
+   "details": [
+    {
+     "l": "Mission",
+     "v": "Coordonner la participation du Canada à la gouvernance des normes internationales (ISO et IEC)"
+    },
+    {
+     "l": "Tâches",
+     "v": "Secrétariat de comités, ordres du jour, suivi des décisions, analyse de politiques, rapports et recommandations, relations avec les partenaires"
+    },
+    {
+     "l": "Études",
+     "v": "Diplôme universitaire en affaires, administration publique, sciences politiques, relations internationales, droit ou discipline équivalente"
+    },
+    {
+     "l": "Expérience",
+     "v": "Au moins 3 ans auprès d'organismes internationaux, en gouvernance, politiques, relations internationales ou normes ; connaissance des comités ISO et IEC demandée"
+    },
+    {
+     "l": "Langues",
+     "v": "Bilingue français et anglais (« SISS/SISS » dans l'annonce, niveau à faire préciser)"
+    },
+    {
+     "l": "Qui peut postuler",
+     "v": "Priorité aux citoyens canadiens et aux résidents permanents"
+    },
+    {
+     "l": "Sécurité",
+     "v": "Cote de fiabilité ; les 5 dernières années doivent en général pouvoir être vérifiées"
+    },
+    {
+     "l": "Type de contrat",
+     "v": "Non précisé dans le texte lu"
+    },
+    {
+     "l": "Publiée",
+     "v": "Le 24 décembre 2026"
+    },
+    {
+     "l": "Pour postuler",
+     "v": "CV et lettre de motivation détaillée, sur le portail du CCN"
+    }
+   ],
+   "plus": [
+    "Très proche d'un profil en relations internationales et finances publiques",
+    "Bon salaire, société d'État fédérale",
+    "Résidents permanents prioritaires comme les citoyens"
+   ],
+   "moins": [
+    "Connaissance de l'ISO et de l'IEC demandée",
+    "Bon niveau exigé dans les deux langues",
+    "Vérification des 5 dernières années, à anticiper pour un séjour à l'étranger"
+   ],
+   "ask": [
+    "Lire les bases sur les comités de l'ISO et de l'IEC avant d'écrire la lettre",
+    "Quel niveau exact est demandé en anglais et en français ?",
+    "Comment se fait la vérification pour des années passées hors du Canada ?",
+    "CV conseillé : Finances publiques, en français, en mettant en avant les relations internationales"
+   ],
+   "url": "https://jobs.dayforcehcm.com/fr-CA/sccccn/CANDIDATEPORTAL/jobs/2237",
+   "vu": "2026-12-25"
+  },
+  {
+   "id": "cv378348",
+   "type": "benevolat",
+   "titre": "Membre du conseil d'administration, finances",
+   "org": "Interval House of Ottawa",
+   "salaire": "Bénévole, jusqu'à 5 places au conseil",
+   "lieu": "Ottawa, hybride",
+   "limite": "2027-01-15",
+   "sc": [
+    7.5,
+    6.5,
+    8,
+    6
+   ],
+   "avis": "À postuler : vraie responsabilité financière et sans expérience de conseil obligatoire, mais l'organisme cherche surtout une personne forte en comptabilité.",
+   "details": [
+    {
+     "l": "Mission",
+     "v": "Siéger au conseil d'un organisme qui héberge et soutient des personnes victimes de violence"
+    },
+    {
+     "l": "Recherche",
+     "v": "Expertise en comptabilité, surtout dans le secteur sans but lucratif"
+    },
+    {
+     "l": "Temps",
+     "v": "5 à 10 heures par mois au minimum, avec au moins un comité"
+    },
+    {
+     "l": "Engagement",
+     "v": "Deux ans au minimum"
+    },
+    {
+     "l": "Exigences",
+     "v": "Intégrité, écoute, esprit d'équipe, intérêt pour la lutte contre la violence fondée sur le genre"
+    },
+    {
+     "l": "Expérience d'un conseil",
+     "v": "Un atout, pas une obligation"
+    },
+    {
+     "l": "Langue",
+     "v": "Annonce en anglais ; français non mentionné"
+    },
+    {
+     "l": "Entrevue",
+     "v": "En mai, selon l'annonce"
+    },
+    {
+     "l": "Publiée",
+     "v": "Le 23 décembre 2026"
+    },
+    {
+     "l": "Pour postuler",
+     "v": "CV et lettre de présentation ; candidature orale par téléphone possible"
+    }
+   ],
+   "plus": [
+    "Expérience de gouvernance et de finances au Canada",
+    "Expérience d'un conseil non obligatoire",
+    "Peu d'heures, compatible avec un emploi"
+   ],
+   "moins": [
+    "Comptabilité canadienne sans doute attendue",
+    "Engagement de deux ans",
+    "Réponse tardive : entrevues en mai",
+    "Sujet difficile"
+   ],
+   "ask": [
+    "Faut-il connaître les règles comptables canadiennes des organismes ?",
+    "Le poste est-il celui de la trésorerie ?",
+    "CV conseillé : Public Finance Analyst, en anglais"
+   ],
+   "url": "https://www.charityvillage.com/job/board-directors-finance-378348",
+   "vu": "2026-12-25"
   }
  ]
 }

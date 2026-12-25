@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24",
+ "maj": "2026-12-25",
  "debut": "2026-12-22",
  "items": [
   {
@@ -179,86 +179,6 @@
     "Le chauffage est-il électrique ?"
    ],
    "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/studio-1-bath-apartment/1745579311",
-   "vu": "2026-12-22"
-  },
-  {
-   "id": "k1744996935",
-   "titre": "Grand studio rénové, Alta Vista",
-   "prix": 1465,
-   "inclus": "charges et stationnement, sans internet",
-   "toutInclus": true,
-   "meuble": true,
-   "dispo": "Depuis le 1er décembre",
-   "quartier": "Secteur résidentiel calme, bus à quelques portes, hôpitaux à pied. Criminalité du secteur : moyenne.",
-   "sc": [
-    7,
-    6.5,
-    7.5,
-    6.5,
-    8
-   ],
-   "avis": "À visiter : le plus grand de la liste, calme et bien équipé.",
-   "details": [
-    {
-     "l": "Surface",
-     "v": "650 pi² (60 m²), sous-sol"
-    },
-    {
-     "l": "Bail",
-     "v": "Un an"
-    },
-    {
-     "l": "Cuisine",
-     "v": "Neuve, avec lave-vaisselle"
-    },
-    {
-     "l": "Salle de bain",
-     "v": "Une, privée"
-    },
-    {
-     "l": "Laverie",
-     "v": "Réservée au logement"
-    },
-    {
-     "l": "À pied",
-     "v": "6 sur 10"
-    },
-    {
-     "l": "Transports",
-     "v": "7 sur 10"
-    },
-    {
-     "l": "Stationnement",
-     "v": "Une place comprise"
-    },
-    {
-     "l": "Animaux",
-     "v": "Refusés"
-    },
-    {
-     "l": "Annonceur",
-     "v": "Propriétaire, noté 5 sur 5 (4 avis), sur Kijiji depuis 2008"
-    },
-    {
-     "l": "Publiée",
-     "v": "Vers le 19 décembre, remise en avant le 24 décembre"
-    }
-   ],
-   "plus": [
-    "Beaucoup d'espace",
-    "Laveuse-sécheuse et lave-vaisselle",
-    "Près de l'Hôpital général et du CHEO"
-   ],
-   "moins": [
-    "Sous-sol",
-    "Matelas une place à apporter",
-    "Internet à payer en plus"
-   ],
-   "ask": [
-    "L'entrée est-elle privée ?",
-    "Peut-on mettre un lit plus grand ?"
-   ],
-   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/beautiful-bachelor-in-alta-vista-utilities-parking-furnished/1744996935",
    "vu": "2026-12-22"
   },
   {
@@ -1255,6 +1175,105 @@
    ],
    "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/furnished-studio-apartment/1747828231",
    "vu": "2026-12-24"
+  },
+  {
+   "id": "r30499480",
+   "titre": "Studio Opus, 320, rue McLeod (Centretown)",
+   "prix": 1600,
+   "inclus": "tout, avec internet, télé et ménage toutes les deux semaines",
+   "toutInclus": true,
+   "meuble": true,
+   "dispo": "Dès que possible",
+   "quartier": "En plein centre, à quelques pas des rues Elgin et Bank et du canal ; épiceries et pharmacie à pied. Criminalité du secteur : élevée.",
+   "sc": [
+    4,
+    9,
+    8.5,
+    4,
+    8
+   ],
+   "avis": "À visiter si le centre-ville est la priorité : prêt à habiter et immeuble avec gardien ou concierge, mais au maximum du budget et dans un secteur moins sûr.",
+   "details": [
+    {
+     "l": "Adresse",
+     "v": "320, rue McLeod, logement 102"
+    },
+    {
+     "l": "Surface",
+     "v": "283 pi² (26 m²) selon Kijiji ; moins de 500 pi² selon Realtor.ca"
+    },
+    {
+     "l": "Bail",
+     "v": "8 mois au minimum, 12 mois de préférence"
+    },
+    {
+     "l": "Meubles",
+     "v": "Tous les meubles des photos, télé murale de 40 pouces ; draps et serviettes à apporter"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Neuve et équipée (casseroles, vaisselle) : petit frigo, four compact à convection, cave à vin ; plaque de cuisson non mentionnée"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Une, privée"
+    },
+    {
+     "l": "Laverie",
+     "v": "Laveuse-sécheuse combinée dans le studio"
+    },
+    {
+     "l": "Immeuble",
+     "v": "Sécurité ou concierge, sauna, gym, salle commune, climatisation"
+    },
+    {
+     "l": "À pied",
+     "v": "Note de 99 sur 100 selon l'annonce"
+    },
+    {
+     "l": "Transports",
+     "v": "À vérifier"
+    },
+    {
+     "l": "Stationnement",
+     "v": "Aucun"
+    },
+    {
+     "l": "Animaux",
+     "v": "Acceptés avec des restrictions"
+    },
+    {
+     "l": "Conditions",
+     "v": "Pièce d'identité, preuve de revenu et dossier de crédit complet"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Agence Engel & Völkers Ottawa, annonce MLS X14167666"
+    },
+    {
+     "l": "Publiée",
+     "v": "Vers le 11 novembre"
+    }
+   ],
+   "plus": [
+    "Tout est compris, même le ménage",
+    "Laverie dans le studio",
+    "Commerces, canal et rues animées à pied",
+    "Agence immobilière"
+   ],
+   "moins": [
+    "Au maximum du budget",
+    "Secteur parmi les plus touchés par la criminalité",
+    "Petit, sans stationnement",
+    "Dossier de crédit et preuve de revenu demandés"
+   ],
+   "ask": [
+    "Quelles garanties sont acceptées sans historique de crédit au Canada ?",
+    "Y a-t-il une plaque de cuisson ?",
+    "Le logement 102 est-il au rez-de-chaussée ?"
+   ],
+   "url": "https://www.realtor.ca/real-estate/30499480/102-320-mcleod-street-ottawa-4103-ottawa-centre",
+   "vu": "2026-12-25"
   }
  ]
 }
