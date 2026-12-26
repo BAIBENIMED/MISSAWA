@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25",
+ "maj": "2026-12-26",
  "debut": "2026-12-22",
  "items": [
   {
@@ -1085,80 +1085,86 @@
    "vu": "2026-12-25"
   },
   {
-   "id": "cv378348",
+   "id": "v-lire-grande-ourse",
    "type": "benevolat",
-   "titre": "Membre du conseil d'administration, finances",
-   "org": "Interval House of Ottawa",
-   "salaire": "Bénévole, jusqu'à 5 places au conseil",
-   "lieu": "Ottawa, hybride",
-   "limite": "2027-01-15",
+   "titre": "Lecture en français à l'école Grande-Ourse",
+   "org": "Association Lire et faire lire Ontario",
+   "salaire": "Bénévole, une heure par semaine pendant 8 semaines",
+   "lieu": "Kanata, 1385, terrasse Halton",
+   "limite": "2027-01-04",
    "sc": [
-    7.5,
     6.5,
-    8,
-    6
+    9.5,
+    6,
+    9
    ],
-   "avis": "À postuler : vraie responsabilité financière et sans expérience de conseil obligatoire, mais l'organisme cherche surtout une personne forte en comptabilité.",
+   "avis": "À tenter pour un premier engagement court en français, si le trajet jusqu'à Kanata convient. S'inscrire vite, car les séances commencent le 12 janvier.",
    "details": [
     {
      "l": "Mission",
-     "v": "Siéger au conseil d'un organisme qui héberge et soutient des personnes victimes de violence"
+     "v": "Lire des albums jeunesse en français à deux petits groupes de 3 à 5 élèves de 1re ou 2e année"
     },
     {
-     "l": "Recherche",
-     "v": "Expertise en comptabilité, surtout dans le secteur sans but lucratif"
+     "l": "Horaire",
+     "v": "Une fois par semaine, 2 séances de 30 minutes à la suite ; jour et heure à demander"
     },
     {
-     "l": "Temps",
-     "v": "5 à 10 heures par mois au minimum, avec au moins un comité"
+     "l": "Durée",
+     "v": "8 semaines, du 12 janvier au 5 mars 2027"
     },
     {
-     "l": "Engagement",
-     "v": "Deux ans au minimum"
-    },
-    {
-     "l": "Exigences",
-     "v": "Intégrité, écoute, esprit d'équipe, intérêt pour la lutte contre la violence fondée sur le genre"
-    },
-    {
-     "l": "Expérience d'un conseil",
-     "v": "Un atout, pas une obligation"
+     "l": "Places",
+     "v": "4"
     },
     {
      "l": "Langue",
-     "v": "Annonce en anglais ; français non mentionné"
+     "v": "Français"
     },
     {
-     "l": "Entrevue",
-     "v": "En mai, selon l'annonce"
+     "l": "Exigences",
+     "v": "Aucun diplôme ni expérience mentionnés"
     },
     {
-     "l": "Publiée",
-     "v": "Le 23 décembre 2026"
+     "l": "Formation",
+     "v": "Séance d'orientation et de formation en ligne avant de commencer"
+    },
+    {
+     "l": "Vérification",
+     "v": "Casier judiciaire et secteur vulnérable ; l'association aide à obtenir le certificat"
+    },
+    {
+     "l": "Réponse",
+     "v": "1 à 6 jours"
     },
     {
      "l": "Pour postuler",
-     "v": "CV et lettre de présentation ; candidature orale par téléphone possible"
+     "v": "Formulaire sur le site de l'association, ou compte Bénévoles Ottawa"
+    },
+    {
+     "l": "Publiée",
+     "v": "24 décembre 2026"
     }
    ],
    "plus": [
-    "Expérience de gouvernance et de finances au Canada",
-    "Expérience d'un conseil non obligatoire",
-    "Peu d'heures, compatible avec un emploi"
+    "Tout en français",
+    "Engagement court et léger",
+    "Nouveaux arrivants bienvenus selon l'annonce",
+    "Expérience dans une école canadienne"
    ],
    "moins": [
-    "Comptabilité canadienne sans doute attendue",
-    "Engagement de deux ans",
-    "Réponse tardive : entrevues en mai",
-    "Sujet difficile"
+    "À Kanata, loin du centre",
+    "Lecture seulement, pas de mathématiques",
+    "Peu de lien avec la finance ou les données",
+    "Vérification à obtenir en peu de temps"
    ],
    "ask": [
-    "Faut-il connaître les règles comptables canadiennes des organismes ?",
-    "Le poste est-il celui de la trésorerie ?",
-    "CV conseillé : Public Finance Analyst, en anglais"
+    "Quel jour et à quelle heure ?",
+    "Le certificat peut-il arriver avant le 12 janvier ?",
+    "Quel bus dessert l'école ?",
+    "CV conseillé : Enseignante, en français"
    ],
-   "url": "https://www.charityvillage.com/job/board-directors-finance-378348",
-   "vu": "2026-12-25"
+   "url": "https://volunteerottawa.ca/volunteer-job/benevole-lectrice-ou-lecteur-a-lecole-elementaire-publique-grande-ourse-kanata/",
+   "vu": "2026-12-26"
   }
  ]
 }
