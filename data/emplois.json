@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27",
+ "maj": "2026-12-28",
  "debut": "2026-12-22",
  "items": [
   {
@@ -875,73 +875,6 @@
    "vu": "2026-12-24"
   },
   {
-   "id": "gc2494144",
-   "type": "emploi",
-   "titre": "Adjointe, Programmes",
-   "org": "Musée des sciences et de la technologie du Canada (Ingenium)",
-   "salaire": "61 805 à 75 206 $ par an",
-   "lieu": "Ottawa",
-   "limite": "2026-12-29",
-   "sc": [
-    7,
-    8,
-    7.5,
-    5.5
-   ],
-   "avis": "Urgent : poste bilingue et bien payé, à envoyer avant le 29 décembre. Lire d'abord l'annonce complète, car ses exigences n'ont pas pu être vérifiées.",
-   "details": [
-    {
-     "l": "Contrat",
-     "v": "Temps plein, temporaire de plus de 6 mois"
-    },
-    {
-     "l": "Missions",
-     "v": "Non affichées pendant la vérification : lire l'annonce complète"
-    },
-    {
-     "l": "Expérience",
-     "v": "À vérifier"
-    },
-    {
-     "l": "Diplôme",
-     "v": "À vérifier"
-    },
-    {
-     "l": "Langues",
-     "v": "Bilingue obligatoire"
-    },
-    {
-     "l": "Sécurité",
-     "v": "À vérifier"
-    },
-    {
-     "l": "Admissibilité",
-     "v": "À vérifier"
-    },
-    {
-     "l": "Pour postuler",
-     "v": "Page de recrutement d'Ingenium, depuis le lien Emplois GC"
-    }
-   ],
-   "plus": [
-    "Le bilinguisme est exigé",
-    "Bon salaire affiché",
-    "Musée national"
-   ],
-   "moins": [
-    "Date limite le 29 décembre, pendant les fêtes",
-    "Missions et exigences non vérifiées",
-    "Contrat temporaire"
-   ],
-   "ask": [
-    "Durée exacte du contrat",
-    "Les résidents permanents sont-ils acceptés ?",
-    "CV conseillé : Agente administrative"
-   ],
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2494144",
-   "vu": "2026-12-24"
-  },
-  {
    "id": "v-odyssey-conseil",
    "type": "benevolat",
    "titre": "Membre du conseil, finances ou trésorerie",
@@ -1165,6 +1098,91 @@
    ],
    "url": "https://volunteerottawa.ca/volunteer-job/benevole-lectrice-ou-lecteur-a-lecole-elementaire-publique-grande-ourse-kanata/",
    "vu": "2026-12-26"
+  },
+  {
+   "id": "gc2446660",
+   "type": "emploi",
+   "titre": "Analyste de données, Mécanisme de réponse rapide",
+   "org": "Affaires mondiales Canada",
+   "salaire": "83 862 à 131 375 $ par an (niveaux EC-04 à EC-06)",
+   "lieu": "Ottawa, au bureau 5 jours par semaine",
+   "limite": "2027-07-29",
+   "sc": [
+    9,
+    6.5,
+    7,
+    4
+   ],
+   "avis": "À tenter pour entrer dans le bassin : analyste de données en affaires internationales, en plein dans le profil. Mais la cote secrète exige la citoyenneté canadienne ; une résidente permanente peut postuler, pas être nommée avant de l'obtenir.",
+   "details": [
+    {
+     "l": "Type",
+     "v": "Inventaire (bassin) ouvert un an, prolongeable ; besoins immédiats 2026-2027 : 3 postes EC-04, 5 EC-05, 1 EC-06"
+    },
+    {
+     "l": "Direction",
+     "v": "Cyberactivités, technologies critiques et résilience démocratique ; division Mécanisme de réponse rapide du Canada"
+    },
+    {
+     "l": "Missions",
+     "v": "Analyser de grands jeux de données avec des langages de programmation ou de script, visualisation de données, notes de breffage et rapports sur les menaces informationnelles étrangères (sources ouvertes, OSINT)"
+    },
+    {
+     "l": "Études",
+     "v": "Grade postsecondaire avec spécialisation en économie, sociologie ou statistique ; un agencement d'études, de formation et d'expérience est accepté"
+    },
+    {
+     "l": "Expérience",
+     "v": "Analyse de données ouvertes et/ou techniques de renseignement de sources ouvertes (OSINT) appliquées à des enjeux pertinents"
+    },
+    {
+     "l": "Langues",
+     "v": "Bilingue impératif : BBB/BBB pour EC-04 et EC-05, CBC/CBC pour EC-06"
+    },
+    {
+     "l": "Sécurité",
+     "v": "Cote secret ; depuis janvier 2025, la citoyenneté canadienne est exigée pour l'obtenir à Affaires mondiales Canada"
+    },
+    {
+     "l": "Admissibilité",
+     "v": "Personnes résidant au Canada, citoyens et résidents permanents ; un résident permanent peut postuler, mais ne sera nommé qu'une fois devenu citoyen"
+    },
+    {
+     "l": "Présence",
+     "v": "Les postes immédiats exigent le bureau d'Ottawa 5 jours par semaine, avec déplacements possibles au Canada et à l'étranger et heures supplémentaires"
+    },
+    {
+     "l": "Évaluation",
+     "v": "Recherches dans le bassin environ une fois par mois ; la rédaction (COM1) peut être évaluée dès la demande : ne pas répondre en style télégraphique"
+    },
+    {
+     "l": "Numéro",
+     "v": "Référence EXT26J-177008-000047, processus 26-EXT-EA-KL-1046986"
+    },
+    {
+     "l": "Publiée",
+     "v": "Bassin affiché, date limite le 29 juillet 2027"
+    }
+   ],
+   "plus": [
+    "Analyse et visualisation de données au cœur du poste",
+    "Spécialisation statistique et économie exactement demandée",
+    "Lien direct avec les affaires internationales",
+    "Résidents permanents invités, date limite très lointaine"
+   ],
+   "moins": [
+    "Nomination impossible sans citoyenneté canadienne, à cause de la cote secrète",
+    "Bilingue impératif, avec test de langue",
+    "Bureau d'Ottawa 5 jours par semaine, déplacements et heures supplémentaires",
+    "Simple bassin : le contact dépend des besoins"
+   ],
+   "ask": [
+    "Vérifier le niveau de langue atteignable (BBB) avant de postuler",
+    "Un résident permanent a-t-il intérêt à entrer dans le bassin en attendant la citoyenneté ?",
+    "CV conseillé : Data Analyst, en français, avec la statistique, la visualisation et les notes d'analyse en tête"
+   ],
+   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2446660",
+   "vu": "2026-12-28"
   }
  ]
 }
