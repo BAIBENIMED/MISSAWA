@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28",
+ "maj": "2026-12-29",
  "debut": "2026-12-22",
  "items": [
   {
@@ -1100,89 +1100,76 @@
    "vu": "2026-12-26"
   },
   {
-   "id": "gc2446660",
+   "id": "jb50987028",
    "type": "emploi",
-   "titre": "Analyste de données, Mécanisme de réponse rapide",
-   "org": "Affaires mondiales Canada",
-   "salaire": "83 862 à 131 375 $ par an (niveaux EC-04 à EC-06)",
-   "lieu": "Ottawa, au bureau 5 jours par semaine",
-   "limite": "2027-07-29",
+   "titre": "Agente de bureau, classe principale, services financiers",
+   "org": "Collège Saint-Alexandre de la Gatineau",
+   "salaire": "26,54 à 32,47 $ de l'heure",
+   "lieu": "Gatineau, sur place",
+   "limite": "2027-01-22",
    "sc": [
-    9,
-    6.5,
     7,
-    4
+    8,
+    5.5,
+    6.5
    ],
-   "avis": "À tenter pour entrer dans le bassin : analyste de données en affaires internationales, en plein dans le profil. Mais la cote secrète exige la citoyenneté canadienne ; une résidente permanente peut postuler, pas être nommée avant de l'obtenir.",
+   "avis": "À vérifier puis à postuler : un poste en finances dans un collège, accessible pour commencer, mais les missions et les exigences ne sont pas affichées sur Guichet-Emplois.",
    "details": [
     {
-     "l": "Type",
-     "v": "Inventaire (bassin) ouvert un an, prolongeable ; besoins immédiats 2026-2027 : 3 postes EC-04, 5 EC-05, 1 EC-06"
+     "l": "Mission",
+     "v": "Travail de bureau au service financier ; missions détaillées à lire sur Jobillico"
     },
     {
-     "l": "Direction",
-     "v": "Cyberactivités, technologies critiques et résilience démocratique ; division Mécanisme de réponse rapide du Canada"
+     "l": "Contrat",
+     "v": "Durée déterminée ou contrat, temps plein ; durée à demander"
     },
     {
-     "l": "Missions",
-     "v": "Analyser de grands jeux de données avec des langages de programmation ou de script, visualisation de données, notes de breffage et rapports sur les menaces informationnelles étrangères (sources ouvertes, OSINT)"
+     "l": "Début",
+     "v": "Dès que possible"
     },
     {
-     "l": "Études",
-     "v": "Grade postsecondaire avec spécialisation en économie, sociologie ou statistique ; un agencement d'études, de formation et d'expérience est accepté"
+     "l": "Places",
+     "v": "1"
     },
     {
-     "l": "Expérience",
-     "v": "Analyse de données ouvertes et/ou techniques de renseignement de sources ouvertes (OSINT) appliquées à des enjeux pertinents"
+     "l": "Exigences",
+     "v": "Non affichées sur Guichet-Emplois, à vérifier"
     },
     {
-     "l": "Langues",
-     "v": "Bilingue impératif : BBB/BBB pour EC-04 et EC-05, CBC/CBC pour EC-06"
+     "l": "Langue",
+     "v": "Titre publié en français ; niveau d'anglais à vérifier"
     },
     {
-     "l": "Sécurité",
-     "v": "Cote secret ; depuis janvier 2025, la citoyenneté canadienne est exigée pour l'obtenir à Affaires mondiales Canada"
-    },
-    {
-     "l": "Admissibilité",
-     "v": "Personnes résidant au Canada, citoyens et résidents permanents ; un résident permanent peut postuler, mais ne sera nommé qu'une fois devenu citoyen"
-    },
-    {
-     "l": "Présence",
-     "v": "Les postes immédiats exigent le bureau d'Ottawa 5 jours par semaine, avec déplacements possibles au Canada et à l'étranger et heures supplémentaires"
-    },
-    {
-     "l": "Évaluation",
-     "v": "Recherches dans le bassin environ une fois par mois ; la rédaction (COM1) peut être évaluée dès la demande : ne pas répondre en style télégraphique"
-    },
-    {
-     "l": "Numéro",
-     "v": "Référence EXT26J-177008-000047, processus 26-EXT-EA-KL-1046986"
+     "l": "Salaire du métier",
+     "v": "Médiane de 29,54 $ de l'heure en Outaouais selon Guichet-Emplois"
     },
     {
      "l": "Publiée",
-     "v": "Bassin affiché, date limite le 29 juillet 2027"
+     "v": "24 décembre 2026"
+    },
+    {
+     "l": "Pour postuler",
+     "v": "Sur Jobillico, offre n° 17799933"
     }
    ],
    "plus": [
-    "Analyse et visualisation de données au cœur du poste",
-    "Spécialisation statistique et économie exactement demandée",
-    "Lien direct avec les affaires internationales",
-    "Résidents permanents invités, date limite très lointaine"
+    "Poste en finances, dans un milieu scolaire",
+    "Temps plein",
+    "Date limite confortable"
    ],
    "moins": [
-    "Nomination impossible sans citoyenneté canadienne, à cause de la cote secrète",
-    "Bilingue impératif, avec test de langue",
-    "Bureau d'Ottawa 5 jours par semaine, déplacements et heures supplémentaires",
-    "Simple bassin : le contact dépend des besoins"
+    "Contrat temporaire",
+    "Missions et exigences non affichées",
+    "Trajet jusqu'à Gatineau, sur place"
    ],
    "ask": [
-    "Vérifier le niveau de langue atteignable (BBB) avant de postuler",
-    "Un résident permanent a-t-il intérêt à entrer dans le bassin en attendant la citoyenneté ?",
-    "CV conseillé : Data Analyst, en français, avec la statistique, la visualisation et les notes d'analyse en tête"
+    "Durée du contrat et possibilité de prolongation",
+    "Expérience et diplôme demandés",
+    "Trajet en bus depuis Ottawa",
+    "CV conseillé : Finances publiques ou Agente administrative, en français"
    ],
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2446660",
-   "vu": "2026-12-28"
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50987028",
+   "vu": "2026-12-29"
   }
  ]
 }
