@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29",
+ "maj": "2026-12-30",
  "debut": "2026-12-22",
  "items": [
   {
@@ -402,72 +402,6 @@
     "CV conseillé : Administrative Officer, en anglais"
    ],
    "url": "https://www.charityvillage.com/job/administrative-coordinator-373566",
-   "vu": "2026-12-22"
-  },
-  {
-   "id": "jb50903146",
-   "type": "emploi",
-   "titre": "Chercheuse en sciences sociales",
-   "org": "Institut Vanier de la famille",
-   "salaire": "70 360 à 93 640 $ par an, à négocier",
-   "lieu": "Nepean (Ottawa), hybride",
-   "limite": "2027-01-01",
-   "sc": [
-    7.5,
-    6,
-    9,
-    5
-   ],
-   "avis": "À tenter en répondant vite : analyses statistiques et économiques, très bon salaire.",
-   "details": [
-    {
-     "l": "Contrat",
-     "v": "Permanent, temps plein, 37,5 h, horaires souples"
-    },
-    {
-     "l": "Début",
-     "v": "À partir du 15 février 2027"
-    },
-    {
-     "l": "Missions",
-     "v": "Analyser des données, études démographiques, sociales et économiques, rédaction, évaluation"
-    },
-    {
-     "l": "Diplôme",
-     "v": "Maîtrise ou expérience équivalente"
-    },
-    {
-     "l": "Expérience",
-     "v": "Un atout, pas une obligation"
-    },
-    {
-     "l": "Langue",
-     "v": "Anglais"
-    },
-    {
-     "l": "Avantages",
-     "v": "Santé, retraite, stationnement gratuit"
-    },
-    {
-     "l": "Admissibilité",
-     "v": "Résidents permanents acceptés"
-    }
-   ],
-   "plus": [
-    "Maîtrise et statistique : au profil",
-    "Soutien aux nouveaux arrivants annoncé",
-    "Début en février seulement"
-   ],
-   "moins": [
-    "Domaines cités : sociologie, psychologie, politique",
-    "Rédaction en anglais de haut niveau",
-    "Date limite le 1er janvier"
-   ],
-   "ask": [
-    "Joindre un exemple de note d'analyse non confidentielle",
-    "CV conseillé : Data Analyst, en anglais"
-   ],
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50903146",
    "vu": "2026-12-22"
   },
   {
@@ -1024,14 +958,14 @@
    "org": "Association Lire et faire lire Ontario",
    "salaire": "Bénévole, une heure par semaine pendant 8 semaines",
    "lieu": "Kanata, 1385, terrasse Halton",
-   "limite": "2027-01-04",
+   "limite": "2027-01-08",
    "sc": [
     6.5,
     9.5,
     6,
     9
    ],
-   "avis": "À tenter pour un premier engagement court en français, si le trajet jusqu'à Kanata convient. S'inscrire vite, car les séances commencent le 12 janvier.",
+   "avis": "À tenter pour un premier engagement court en français, si le trajet jusqu'à Kanata convient le mercredi matin. S'inscrire vite, car les séances commencent le 13 janvier.",
    "details": [
     {
      "l": "Mission",
@@ -1039,11 +973,11 @@
     },
     {
      "l": "Horaire",
-     "v": "Une fois par semaine, 2 séances de 30 minutes à la suite ; jour et heure à demander"
+     "v": "Le mercredi, de 9 h 30 à 11 h 30, avec 2 séances de lecture de 30 minutes"
     },
     {
      "l": "Durée",
-     "v": "8 semaines, du 12 janvier au 5 mars 2027"
+     "v": "8 semaines, du 13 janvier au 3 mars 2027"
     },
     {
      "l": "Places",
@@ -1075,7 +1009,7 @@
     },
     {
      "l": "Publiée",
-     "v": "24 décembre 2026"
+     "v": "29 décembre 2026 (annonce mise à jour)"
     }
    ],
    "plus": [
@@ -1088,11 +1022,11 @@
     "À Kanata, loin du centre",
     "Lecture seulement, pas de mathématiques",
     "Peu de lien avec la finance ou les données",
-    "Vérification à obtenir en peu de temps"
+    "Vérification à obtenir en peu de temps",
+    "Le mercredi matin : difficile avec un emploi à temps plein"
    ],
    "ask": [
-    "Quel jour et à quelle heure ?",
-    "Le certificat peut-il arriver avant le 12 janvier ?",
+    "Le certificat peut-il arriver avant le 13 janvier ?",
     "Quel bus dessert l'école ?",
     "CV conseillé : Enseignante, en français"
    ],
@@ -1100,76 +1034,168 @@
    "vu": "2026-12-26"
   },
   {
-   "id": "jb50987028",
+   "id": "cv379728",
    "type": "emploi",
-   "titre": "Agente de bureau, classe principale, services financiers",
-   "org": "Collège Saint-Alexandre de la Gatineau",
-   "salaire": "26,54 à 32,47 $ de l'heure",
-   "lieu": "Gatineau, sur place",
-   "limite": "2027-01-22",
+   "titre": "Coordonnatrice, données et administration",
+   "org": "Fondation du CHEO (hôpital pour enfants)",
+   "salaire": "55 000 à 60 000 $ par an",
+   "lieu": "Ottawa, 415, chemin Smyth, sur place",
+   "limite": "2027-01-13",
    "sc": [
     7,
-    8,
-    5.5,
-    6.5
+    9,
+    6.5,
+    7.5
    ],
-   "avis": "À vérifier puis à postuler : un poste en finances dans un collège, accessible pour commencer, mais les missions et les exigences ne sont pas affichées sur Guichet-Emplois.",
+   "avis": "À postuler : poste bilingue, exigences accessibles et bons avantages. C'est surtout de l'accueil, de la saisie et du bureau, pas de l'analyse de données.",
    "details": [
     {
      "l": "Mission",
-     "v": "Travail de bureau au service financier ; missions détaillées à lire sur Jobillico"
+     "v": "Répondre au téléphone et accueillir les visiteurs, traiter les dons, tenir à jour la base des donateurs, gérer le bureau et les fournisseurs"
+    },
+    {
+     "l": "Données",
+     "v": "Saisie, contrôles réguliers et correction des erreurs dans le logiciel Raiser's Edge"
+    },
+    {
+     "l": "Équipe",
+     "v": "Services partagés ; poste rattaché à la personne responsable des bases de données et de l'analyse"
     },
     {
      "l": "Contrat",
-     "v": "Durée déterminée ou contrat, temps plein ; durée à demander"
+     "v": "Temps plein, nouveau poste"
     },
     {
-     "l": "Début",
-     "v": "Dès que possible"
+     "l": "Diplôme",
+     "v": "Diplôme collégial ou universitaire dans un domaine lié, ou formation et expérience équivalentes"
     },
     {
-     "l": "Places",
-     "v": "1"
+     "l": "Expérience",
+     "v": "Coordination administrative, travail de bureau ou accueil ; aucune durée précisée"
     },
     {
-     "l": "Exigences",
-     "v": "Non affichées sur Guichet-Emplois, à vérifier"
+     "l": "Outils",
+     "v": "Microsoft 365 (Outlook, Word, Excel, Teams) ; Raiser's Edge est un atout"
     },
     {
-     "l": "Langue",
-     "v": "Titre publié en français ; niveau d'anglais à vérifier"
+     "l": "Langues",
+     "v": "Anglais et français exigés"
     },
     {
-     "l": "Salaire du métier",
-     "v": "Médiane de 29,54 $ de l'heure en Outaouais selon Guichet-Emplois"
+     "l": "Avantages",
+     "v": "Retraite HOOPP, assurance santé complémentaire, programmes de bien-être"
+    },
+    {
+     "l": "Vérification",
+     "v": "Casier judiciaire avant la prise de poste"
     },
     {
      "l": "Publiée",
-     "v": "24 décembre 2026"
+     "v": "29 décembre 2026"
     },
     {
      "l": "Pour postuler",
-     "v": "Sur Jobillico, offre n° 17799933"
+     "v": "CV et lettre de motivation par courriel ; l'adresse et l'objet à écrire sont dans l'annonce"
     }
    ],
    "plus": [
-    "Poste en finances, dans un milieu scolaire",
-    "Temps plein",
-    "Date limite confortable"
+    "Le français est exigé",
+    "Aucune durée minimale d'expérience",
+    "Retraite et assurance santé",
+    "L'annonce encourage à postuler même sans remplir tous les critères"
    ],
    "moins": [
-    "Contrat temporaire",
-    "Missions et exigences non affichées",
-    "Trajet jusqu'à Gatineau, sur place"
+    "Peu d'analyse de données",
+    "Beaucoup de téléphone et d'interruptions",
+    "Sur place, pas de télétravail",
+    "Salaire moyen"
    ],
    "ask": [
-    "Durée du contrat et possibilité de prolongation",
-    "Expérience et diplôme demandés",
-    "Trajet en bus depuis Ottawa",
-    "CV conseillé : Finances publiques ou Agente administrative, en français"
+    "Quelle part du temps est consacrée au téléphone ?",
+    "Y a-t-il une évolution possible vers l'analyse de données ?",
+    "Envoyer avant le 13 janvier : le site affiche le 14, mais le texte de l'annonce dit le 13",
+    "CV conseillé : Agente administrative (ou Administrative Officer en anglais)"
    ],
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50987028",
-   "vu": "2026-12-29"
+   "url": "https://www.charityvillage.com/job/coordinator-data-administration-379728",
+   "vu": "2026-12-30"
+  },
+  {
+   "id": "gc2497112",
+   "type": "emploi",
+   "titre": "Agente principale, Programmes et permis (patinoire du canal Rideau)",
+   "org": "Commission de la capitale nationale (CCN)",
+   "salaire": "77 281 à 102 535 $ par an, en révision",
+   "lieu": "Ottawa, hybride, avec visites sur le terrain",
+   "limite": "2027-01-10",
+   "sc": [
+    7,
+    8.5,
+    8,
+    5
+   ],
+   "avis": "À tenter pour le salaire et la gestion de budgets et de partenaires, si le travail dehors en hiver ne dérange pas. Le poste demande de conduire sur la glace.",
+   "details": [
+    {
+     "l": "Mission",
+     "v": "Coordonner la patinoire du canal Rideau et le programme des tulipes : planification, budgets, ententes, contrats et entrepreneurs"
+    },
+    {
+     "l": "Analyse",
+     "v": "Analyser des renseignements et des données pour améliorer les programmes"
+    },
+    {
+     "l": "Contrat",
+     "v": "Permanent (durée indéterminée), temps plein, niveau RÉ-05"
+    },
+    {
+     "l": "Diplôme",
+     "v": "Études postsecondaires en administration des affaires, administration publique ou gestion de projets, ou combinaison acceptable d'études et d'expérience"
+    },
+    {
+     "l": "Expérience",
+     "v": "3 à 5 ans en coordination et administration de programmes, projets et activités"
+    },
+    {
+     "l": "Langues",
+     "v": "Bilingue, niveau BBB"
+    },
+    {
+     "l": "Sécurité",
+     "v": "Cote de fiabilité à obtenir"
+    },
+    {
+     "l": "Qui peut postuler",
+     "v": "Aucune condition de citoyenneté affichée dans la fiche ; à vérifier au moment de postuler"
+    },
+    {
+     "l": "Conditions",
+     "v": "Longues périodes dehors, terrain glacé, conduite sur la glace, équipement de protection"
+    },
+    {
+     "l": "Pour postuler",
+     "v": "Sur le site de recrutement de la CCN"
+    }
+   ],
+   "plus": [
+    "Bon salaire et poste permanent",
+    "Budgets, contrats et partenaires, comme dans le profil",
+    "Bilingue",
+    "Travail hybride"
+   ],
+   "moins": [
+    "Beaucoup de travail à l'extérieur en hiver",
+    "Conduite nécessaire sur la glace",
+    "Gestion de chantier et d'entrepreneurs, peu de finance pure",
+    "Concurrence probable"
+   ],
+   "ask": [
+    "Le permis de conduire est-il obligatoire, et de quel type ?",
+    "Les résidents permanents sont-ils acceptés ?",
+    "Envoyer avant le 10 janvier : le site fédéral affiche le 11, la CCN le 10",
+    "CV conseillé : Agente administrative ou Finances publiques, en français"
+   ],
+   "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=DNQV4N&cws=40&rid=797",
+   "vu": "2026-12-30"
   }
  ]
 }
