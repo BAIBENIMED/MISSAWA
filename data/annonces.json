@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30",
+ "maj": "2026-12-31",
  "debut": "2026-12-22",
  "items": [
   {
@@ -95,91 +95,6 @@
    ],
    "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/furnished-walkout-basement-studio-1225-jan-1/1747211114",
    "vu": "2026-12-24"
-  },
-  {
-   "id": "k1745579311",
-   "titre": "Studio avec balcon, Kitchissippi",
-   "prix": 1339,
-   "inclus": "eau ; électricité en plus, 150 à 250 $ par mois en hiver",
-   "toutInclus": false,
-   "meuble": true,
-   "dispo": "1er janvier",
-   "quartier": "Près du centre et des bureaux du gouvernement, train léger à 10 minutes à pied. Criminalité du secteur : moyenne.",
-   "sc": [
-    7.5,
-    8,
-    7,
-    6,
-    6.5
-   ],
-   "avis": "À visiter : immeuble surveillé et très bien relié, mais comptez environ 1 500 à 1 600 $ en hiver.",
-   "details": [
-    {
-     "l": "Surface",
-     "v": "375 pi² (35 m²), balcon privé"
-    },
-    {
-     "l": "Bail",
-     "v": "Sous-location ou reprise de bail jusqu'au 30 septembre 2027"
-    },
-    {
-     "l": "Cuisine",
-     "v": "Complète"
-    },
-    {
-     "l": "Salle de bain",
-     "v": "Complète, privée"
-    },
-    {
-     "l": "Laverie",
-     "v": "Dans l'immeuble"
-    },
-    {
-     "l": "Immeuble",
-     "v": "Sécurité 24 h, ascenseur, gym, salle commune, rangement"
-    },
-    {
-     "l": "À pied",
-     "v": "7 sur 10"
-    },
-    {
-     "l": "Transports",
-     "v": "9 sur 10, station Tunney's Pasture à environ 10 minutes"
-    },
-    {
-     "l": "Stationnement",
-     "v": "Intérieur, 120 $ par mois"
-    },
-    {
-     "l": "Animaux",
-     "v": "Acceptés"
-    },
-    {
-     "l": "Annonceur",
-     "v": "Locataire actuel, sur Kijiji depuis 2014"
-    },
-    {
-     "l": "Publiée",
-     "v": "Avant la fin novembre"
-    }
-   ],
-   "plus": [
-    "Immeuble avec sécurité 24 h",
-    "Meilleure desserte en transports de la liste",
-    "Vraie cuisine et balcon"
-   ],
-   "moins": [
-    "Facture d'électricité élevée en hiver",
-    "Fumer est permis selon la fiche",
-    "Annonce ancienne"
-   ],
-   "ask": [
-    "Quels meubles restent dans le studio ?",
-    "Le gestionnaire accepte-t-il la reprise du bail ?",
-    "Le chauffage est-il électrique ?"
-   ],
-   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/studio-1-bath-apartment/1745579311",
-   "vu": "2026-12-22"
   },
   {
    "id": "k1747641582",
@@ -1274,6 +1189,95 @@
    ],
    "url": "https://www.realtor.ca/real-estate/30499480/102-320-mcleod-street-ottawa-4103-ottawa-centre",
    "vu": "2026-12-25"
+  },
+  {
+   "id": "k1748068170",
+   "titre": "Studio au 110, rue Stewart (Côte-de-Sable)",
+   "prix": 1350,
+   "inclus": "chauffage et eau ; électricité et internet à demander",
+   "toutInclus": false,
+   "meuble": true,
+   "dispo": "1er janvier",
+   "quartier": "Côte-de-Sable, à côté de l'Université d'Ottawa ; commerces et transports fréquents à pied. Criminalité du secteur : élevée.",
+   "sc": [
+    4,
+    8.5,
+    6.5,
+    7,
+    6
+   ],
+   "avis": "À vérifier : immeuble avec ascenseur et sécurité, bien placé et à prix correct, mais secteur moins sûr et annonce très courte.",
+   "details": [
+    {
+     "l": "Surface",
+     "v": "850 pi² (79 m²) selon l'annonce, très grand pour un studio : à vérifier"
+    },
+    {
+     "l": "Bail",
+     "v": "Un an"
+    },
+    {
+     "l": "Meubles",
+     "v": "Annoncé meublé, sans liste des meubles : à demander"
+    },
+    {
+     "l": "Cuisine",
+     "v": "Réfrigérateur mentionné ; cuisinière à demander"
+    },
+    {
+     "l": "Salle de bain",
+     "v": "Une"
+    },
+    {
+     "l": "Laverie",
+     "v": "Dans l'immeuble"
+    },
+    {
+     "l": "Immeuble",
+     "v": "Ascenseur, concierge, sécurité 24 h sur 24, local à vélos, rangement"
+    },
+    {
+     "l": "À pied",
+     "v": "9 sur 10"
+    },
+    {
+     "l": "Transports",
+     "v": "8 sur 10, au moins une ligne fréquente à pied"
+    },
+    {
+     "l": "Stationnement",
+     "v": "Une place indiquée, mais le texte dit seulement « peut-être »"
+    },
+    {
+     "l": "Animaux",
+     "v": "Acceptés"
+    },
+    {
+     "l": "Annonceur",
+     "v": "Propriétaire, noté 5 sur 5 (1 avis), sur Kijiji depuis 2006"
+    },
+    {
+     "l": "Publiée",
+     "v": "Le 30 décembre"
+    }
+   ],
+   "plus": [
+    "Immeuble avec ascenseur et sécurité",
+    "Université, commerces et bus à pied",
+    "Chauffage et eau compris"
+   ],
+   "moins": [
+    "Secteur parmi les plus touchés par la criminalité",
+    "Description très courte",
+    "Électricité et internet non mentionnés"
+   ],
+   "ask": [
+    "Quels meubles sont fournis ?",
+    "Surface exacte et prix de l'électricité",
+    "La place de stationnement est-elle vraiment comprise ?"
+   ],
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/studio-for-rent-for-january-1st/1748068170",
+   "vu": "2026-12-31"
   }
  ]
 }

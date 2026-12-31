@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30",
+ "maj": "2026-12-31",
  "debut": "2026-12-22",
  "items": [
   {
@@ -349,59 +349,6 @@
     "CV conseillé : Enseignante ou Teacher"
    ],
    "url": "https://volunteerottawa.ca/volunteer-job/virtual-after-school-tutor/",
-   "vu": "2026-12-22"
-  },
-  {
-   "id": "cv373566",
-   "type": "emploi",
-   "titre": "Coordonnatrice administrative",
-   "org": "Fondation Aga Khan Canada",
-   "salaire": "51 500 à 57 000 $ par an",
-   "lieu": "Ottawa, sur place",
-   "limite": "2026-12-31",
-   "sc": [
-    8,
-    6,
-    7,
-    7
-   ],
-   "avis": "Urgent et pertinent : une organisation de développement international.",
-   "details": [
-    {
-     "l": "Contrat",
-     "v": "Temps plein"
-    },
-    {
-     "l": "Domaine",
-     "v": "Soutien administratif"
-    },
-    {
-     "l": "Niveau",
-     "v": "Expérimentée, sans encadrement"
-    },
-    {
-     "l": "Langues",
-     "v": "Non indiquées"
-    },
-    {
-     "l": "Missions",
-     "v": "Non affichées sur CharityVillage : lire l'annonce complète"
-    }
-   ],
-   "plus": [
-    "Une expérience en coopération internationale se démarque",
-    "Salaire affiché"
-   ],
-   "moins": [
-    "Date limite très proche, pendant les fêtes",
-    "Travail sur place",
-    "Description incomplète"
-   ],
-   "ask": [
-    "Lire la description complète avec le bouton Apply",
-    "CV conseillé : Administrative Officer, en anglais"
-   ],
-   "url": "https://www.charityvillage.com/job/administrative-coordinator-373566",
    "vu": "2026-12-22"
   },
   {
@@ -1196,6 +1143,77 @@
    ],
    "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=DNQV4N&cws=40&rid=797",
    "vu": "2026-12-30"
+  },
+  {
+   "id": "jb50903146",
+   "type": "emploi",
+   "titre": "Spécialiste, recherche et connaissances",
+   "org": "Institut Vanier de la famille",
+   "salaire": "70 360 à 93 640 $ par an",
+   "lieu": "Ottawa, hybride ; télétravail possible",
+   "limite": "",
+   "sc": [
+    8,
+    5.5,
+    9,
+    4.5
+   ],
+   "avis": "À postuler avant le 4 janvier : bon salaire et vrai travail sur les données sociales, mais il faut une très bonne rédaction en anglais.",
+   "details": [
+    {
+     "l": "Mission",
+     "v": "Rechercher des études, extraire et interpréter des données de Statistique Canada, préparer tableaux, synthèses et fiches en langage simple, vérifier les chiffres et relire les publications"
+    },
+    {
+     "l": "Contrat",
+     "v": "Permanent, temps plein, 37,5 heures par semaine"
+    },
+    {
+     "l": "Début",
+     "v": "Dès le 15 février 2027"
+    },
+    {
+     "l": "Exigences",
+     "v": "Maîtrise en sciences sociales, politiques publiques ou domaine proche (équivalent en expérience accepté selon le Guichet-Emplois), recherche, rédaction et révision, Excel"
+    },
+    {
+     "l": "Langues",
+     "v": "Anglais ; le français est un atout, surtout pour lire et relire"
+    },
+    {
+     "l": "Avantages",
+     "v": "4 semaines de vacances, assurances santé, dentaire et vie payées par l’employeur, régime de retraite"
+    },
+    {
+     "l": "Qui peut postuler",
+     "v": "Citoyens, résidents permanents et titulaires d’un permis de travail"
+    },
+    {
+     "l": "Date limite",
+     "v": "Jusqu'à ce que le poste soit pourvu ; étude des candidatures dès le 4 janvier 2027. L'annonce du Guichet-Emplois se termine le 1er janvier."
+    },
+    {
+     "l": "Pour postuler",
+     "v": "En ligne, sur la page de l'employeur"
+    }
+   ],
+   "plus": [
+    "Statistiques et analyse au centre du poste",
+    "Salaire et avantages solides",
+    "Candidatures aux compétences transférables encouragées"
+   ],
+   "moins": [
+    "Beaucoup de rédaction et de révision en anglais",
+    "Maîtrise demandée en sciences sociales ou domaine proche",
+    "Expérience en diffusion de la recherche souhaitée"
+   ],
+   "ask": [
+    "Postuler avant le 4 janvier",
+    "Montrer des exemples de notes de synthèse et de tableaux de données",
+    "CV conseillé : Data Analyst, en anglais"
+   ],
+   "url": "https://secure.collage.co/jobs/vanierinstitute/67674",
+   "vu": "2026-12-31"
   }
  ]
 }
