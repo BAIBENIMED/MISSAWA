@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31",
+ "maj": "2027-01-01",
  "debut": "2026-12-22",
  "items": [
   {
@@ -1067,84 +1067,6 @@
    "vu": "2026-12-30"
   },
   {
-   "id": "gc2497112",
-   "type": "emploi",
-   "titre": "Agente principale, Programmes et permis (patinoire du canal Rideau)",
-   "org": "Commission de la capitale nationale (CCN)",
-   "salaire": "77 281 à 102 535 $ par an, en révision",
-   "lieu": "Ottawa, hybride, avec visites sur le terrain",
-   "limite": "2027-01-10",
-   "sc": [
-    7,
-    8.5,
-    8,
-    5
-   ],
-   "avis": "À tenter pour le salaire et la gestion de budgets et de partenaires, si le travail dehors en hiver ne dérange pas. Le poste demande de conduire sur la glace.",
-   "details": [
-    {
-     "l": "Mission",
-     "v": "Coordonner la patinoire du canal Rideau et le programme des tulipes : planification, budgets, ententes, contrats et entrepreneurs"
-    },
-    {
-     "l": "Analyse",
-     "v": "Analyser des renseignements et des données pour améliorer les programmes"
-    },
-    {
-     "l": "Contrat",
-     "v": "Permanent (durée indéterminée), temps plein, niveau RÉ-05"
-    },
-    {
-     "l": "Diplôme",
-     "v": "Études postsecondaires en administration des affaires, administration publique ou gestion de projets, ou combinaison acceptable d'études et d'expérience"
-    },
-    {
-     "l": "Expérience",
-     "v": "3 à 5 ans en coordination et administration de programmes, projets et activités"
-    },
-    {
-     "l": "Langues",
-     "v": "Bilingue, niveau BBB"
-    },
-    {
-     "l": "Sécurité",
-     "v": "Cote de fiabilité à obtenir"
-    },
-    {
-     "l": "Qui peut postuler",
-     "v": "Aucune condition de citoyenneté affichée dans la fiche ; à vérifier au moment de postuler"
-    },
-    {
-     "l": "Conditions",
-     "v": "Longues périodes dehors, terrain glacé, conduite sur la glace, équipement de protection"
-    },
-    {
-     "l": "Pour postuler",
-     "v": "Sur le site de recrutement de la CCN"
-    }
-   ],
-   "plus": [
-    "Bon salaire et poste permanent",
-    "Budgets, contrats et partenaires, comme dans le profil",
-    "Bilingue",
-    "Travail hybride"
-   ],
-   "moins": [
-    "Beaucoup de travail à l'extérieur en hiver",
-    "Conduite nécessaire sur la glace",
-    "Gestion de chantier et d'entrepreneurs, peu de finance pure",
-    "Concurrence probable"
-   ],
-   "ask": [
-    "Le permis de conduire est-il obligatoire, et de quel type ?",
-    "Les résidents permanents sont-ils acceptés ?",
-    "Envoyer avant le 10 janvier : le site fédéral affiche le 11, la CCN le 10",
-    "CV conseillé : Agente administrative ou Finances publiques, en français"
-   ],
-   "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=DNQV4N&cws=40&rid=797",
-   "vu": "2026-12-30"
-  },
-  {
    "id": "jb50903146",
    "type": "emploi",
    "titre": "Spécialiste, recherche et connaissances",
@@ -1214,6 +1136,86 @@
    ],
    "url": "https://secure.collage.co/jobs/vanierinstitute/67674",
    "vu": "2026-12-31"
+  },
+  {
+   "id": "gc2497701",
+   "type": "emploi",
+   "titre": "Analyste principale, modélisation (gouvernance des modèles)",
+   "org": "Société canadienne d'hypothèques et de logement (SCHL)",
+   "salaire": "73 555 à 91 944 $ par an, prime de rendement annuelle",
+   "lieu": "Ottawa ou un autre bureau de la SCHL, hybride",
+   "limite": "2027-01-29",
+   "sc": [
+    8.5,
+    5.5,
+    8,
+    5
+   ],
+   "avis": "À postuler : finance, statistique et rapports à la direction, avec une maîtrise comme atout. Les obstacles sont l'expérience demandée en institution financière et l'anglais de niveau élevé.",
+   "details": [
+    {
+     "l": "Contrat",
+     "v": "Temporaire, 18 mois, temps plein"
+    },
+    {
+     "l": "Missions",
+     "v": "Rapports pour la haute direction sur le risque de modèle, inventaire des modèles de l'entreprise, suivi de la conformité, outils et procédures, échanges avec les équipes"
+    },
+    {
+     "l": "Diplôme",
+     "v": "Baccalauréat en finance, économie, statistique ou actuariat, ou combinaison équivalente ; maîtrise appréciée"
+    },
+    {
+     "l": "Expérience",
+     "v": "Au moins 3 ans en institution financière, de préférence en gestion des risques, conformité ou modèles de risque"
+    },
+    {
+     "l": "Atouts",
+     "v": "Titre FRM, CFA, PRM ou actuariat, non obligatoire"
+    },
+    {
+     "l": "Langues",
+     "v": "Anglais essentiel ; niveaux indiqués « ZZZ » dans la fiche, à faire préciser"
+    },
+    {
+     "l": "Sécurité",
+     "v": "Cote Secret exigée"
+    },
+    {
+     "l": "Admissibilité",
+     "v": "Toute personne ayant le droit de travailler au Canada ; effet du statut de résident permanent sur la cote Secret à vérifier"
+    },
+    {
+     "l": "Avantages",
+     "v": "Vacances, assurance collective dès le premier jour, formation et mentorat"
+    },
+    {
+     "l": "Date limite",
+     "v": "29 janvier 2027 selon Emplois GC ; la fiche de la SCHL dit « jusqu'à ce qu'une candidature soit retenue »"
+    },
+    {
+     "l": "Numéro",
+     "v": "12781"
+    }
+   ],
+   "plus": [
+    "Finance et statistique citées dans les diplômes demandés",
+    "Maîtrise appréciée",
+    "Bon salaire et 18 mois de contrat"
+   ],
+   "moins": [
+    "Expérience en institution financière demandée",
+    "Anglais essentiel, le français ne compte pas",
+    "Cote Secret, plus longue à obtenir"
+   ],
+   "ask": [
+    "La cote Secret est-elle possible avec la résidence permanente ?",
+    "Une expérience en administration publique des finances compte-t-elle comme institution financière ?",
+    "Postuler sans attendre, car le poste peut être pourvu avant la date limite",
+    "CV conseillé : Public Finance Analyst, en anglais"
+   ],
+   "url": "https://careers.cmhc-schl.gc.ca/job/Ottawa-Analyste-principal%2C-Mod%C3%A9lisation/609280717/",
+   "vu": "2027-01-01"
   }
  ]
 }
