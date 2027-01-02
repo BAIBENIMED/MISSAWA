@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01",
+ "maj": "2027-01-02",
  "debut": "2026-12-22",
  "items": [
   {
@@ -1067,77 +1067,6 @@
    "vu": "2026-12-30"
   },
   {
-   "id": "jb50903146",
-   "type": "emploi",
-   "titre": "Spécialiste, recherche et connaissances",
-   "org": "Institut Vanier de la famille",
-   "salaire": "70 360 à 93 640 $ par an",
-   "lieu": "Ottawa, hybride ; télétravail possible",
-   "limite": "",
-   "sc": [
-    8,
-    5.5,
-    9,
-    4.5
-   ],
-   "avis": "À postuler avant le 4 janvier : bon salaire et vrai travail sur les données sociales, mais il faut une très bonne rédaction en anglais.",
-   "details": [
-    {
-     "l": "Mission",
-     "v": "Rechercher des études, extraire et interpréter des données de Statistique Canada, préparer tableaux, synthèses et fiches en langage simple, vérifier les chiffres et relire les publications"
-    },
-    {
-     "l": "Contrat",
-     "v": "Permanent, temps plein, 37,5 heures par semaine"
-    },
-    {
-     "l": "Début",
-     "v": "Dès le 15 février 2027"
-    },
-    {
-     "l": "Exigences",
-     "v": "Maîtrise en sciences sociales, politiques publiques ou domaine proche (équivalent en expérience accepté selon le Guichet-Emplois), recherche, rédaction et révision, Excel"
-    },
-    {
-     "l": "Langues",
-     "v": "Anglais ; le français est un atout, surtout pour lire et relire"
-    },
-    {
-     "l": "Avantages",
-     "v": "4 semaines de vacances, assurances santé, dentaire et vie payées par l’employeur, régime de retraite"
-    },
-    {
-     "l": "Qui peut postuler",
-     "v": "Citoyens, résidents permanents et titulaires d’un permis de travail"
-    },
-    {
-     "l": "Date limite",
-     "v": "Jusqu'à ce que le poste soit pourvu ; étude des candidatures dès le 4 janvier 2027. L'annonce du Guichet-Emplois se termine le 1er janvier."
-    },
-    {
-     "l": "Pour postuler",
-     "v": "En ligne, sur la page de l'employeur"
-    }
-   ],
-   "plus": [
-    "Statistiques et analyse au centre du poste",
-    "Salaire et avantages solides",
-    "Candidatures aux compétences transférables encouragées"
-   ],
-   "moins": [
-    "Beaucoup de rédaction et de révision en anglais",
-    "Maîtrise demandée en sciences sociales ou domaine proche",
-    "Expérience en diffusion de la recherche souhaitée"
-   ],
-   "ask": [
-    "Postuler avant le 4 janvier",
-    "Montrer des exemples de notes de synthèse et de tableaux de données",
-    "CV conseillé : Data Analyst, en anglais"
-   ],
-   "url": "https://secure.collage.co/jobs/vanierinstitute/67674",
-   "vu": "2026-12-31"
-  },
-  {
    "id": "gc2497701",
    "type": "emploi",
    "titre": "Analyste principale, modélisation (gouvernance des modèles)",
@@ -1216,6 +1145,85 @@
    ],
    "url": "https://careers.cmhc-schl.gc.ca/job/Ottawa-Analyste-principal%2C-Mod%C3%A9lisation/609280717/",
    "vu": "2027-01-01"
+  },
+  {
+   "id": "cv373967",
+   "type": "emploi",
+   "titre": "Gestionnaire de programme, collecte de fonds (données et dons)",
+   "org": "Inter Pares",
+   "salaire": "84 537 $ par an",
+   "lieu": "Ottawa, centre-ville, hybride",
+   "limite": "2027-01-10",
+   "sc": [
+    6.5,
+    9.5,
+    9,
+    4.5
+   ],
+   "avis": "À postuler si le secteur associatif attire : bilingue, très bien payé et tourné vers les données, mais l'expérience en collecte de fonds demandée est l'obstacle.",
+   "details": [
+    {
+     "l": "Mission",
+     "v": "Traiter les dons et les reçus fiscaux, rapprocher les recettes, tenir la base de données, faire les requêtes et suivre les résultats de la collecte"
+    },
+    {
+     "l": "Contrat",
+     "v": "Temps plein ; prise de poste dès que possible, avant mai 2027"
+    },
+    {
+     "l": "Présence",
+     "v": "Hybride, 2 à 3 jours par semaine au bureau"
+    },
+    {
+     "l": "Langues",
+     "v": "Très bonne maîtrise de l'anglais ou du français, bonne maîtrise de l'autre ; évaluées en entrevue"
+    },
+    {
+     "l": "Expérience",
+     "v": "2 à 3 ans selon CharityVillage ; collecte de fonds dans le secteur à but non lucratif et bases de données de donateurs"
+    },
+    {
+     "l": "Atouts",
+     "v": "Raiser's Edge NXT ou autre logiciel de gestion des relations, FundraiseUp, Omatic"
+    },
+    {
+     "l": "Avantages",
+     "v": "Santé et dentaire, assurance vie, retraite, quatre semaines de vacances dès l'arrivée"
+    },
+    {
+     "l": "Organisation",
+     "v": "Structure sans hiérarchie : décisions par consensus et même salaire de base pour tous"
+    },
+    {
+     "l": "Qui peut postuler",
+     "v": "Autorisation de travailler au Canada demandée"
+    },
+    {
+     "l": "Pour postuler",
+     "v": "Formulaire en ligne avec CV et lettre, en français ou en anglais ; dossier incomplet non examiné"
+    },
+    {
+     "l": "Publiée",
+     "v": "11 décembre sur le site de l'organisme, 1er janvier sur CharityVillage"
+    }
+   ],
+   "plus": [
+    "Salaire élevé pour 2 à 3 ans d'expérience",
+    "Vrai travail sur les données et le rapprochement de comptes",
+    "Candidature possible en français"
+   ],
+   "moins": [
+    "Expérience en collecte de fonds demandée",
+    "Connaissance des règles fiscales des organismes de bienfaisance attendue",
+    "Travail en soirée ou en fin de semaine à l'occasion"
+   ],
+   "ask": [
+    "Une expérience en finances et en données peut-elle remplacer la collecte de fonds ?",
+    "Expliquer dans la lettre l'intérêt pour la justice sociale et dire si l'IA a été utilisée",
+    "CV conseillé : Data Analyst, en français"
+   ],
+   "url": "https://interpares.ca/fr/recrutement-gestionnaire-de-programme-collecte-de-fonds/",
+   "vu": "2027-01-02"
   }
  ]
 }

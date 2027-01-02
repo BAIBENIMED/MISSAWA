@@ -1,9 +1,9 @@
 {
- "maj": "2027-01-01",
+ "maj": "2027-01-02",
  "debut": "2026-12-22",
  "items": [
   {
-   "id": "k1747211114",
+   "id": "k1748131898",
    "titre": "Studio avec entrée privée, Whitehaven",
    "prix": 1225,
    "inclus": "tout, avec internet et stationnement",
@@ -22,11 +22,11 @@
    "details": [
     {
      "l": "Surface",
-     "v": "237 pi² (22 m²), sous-sol de plain-pied avec le jardin"
+     "v": "Environ 280 pi² (26 m²), sous-sol de plain-pied avec le jardin"
     },
     {
      "l": "Bail",
-     "v": "Un an ; premier et dernier mois à payer au départ"
+     "v": "Six mois au minimum pour commencer selon le texte, mais la fiche indique un an : à préciser ; premier et dernier mois à payer au départ"
     },
     {
      "l": "Meubles",
@@ -74,7 +74,11 @@
     },
     {
      "l": "Publiée",
-     "v": "Vers le 10 décembre"
+     "v": "Annonce republiée vers le 1er janvier 2027 (même studio, même prix)"
+    },
+    {
+     "l": "Dossier",
+     "v": "Bon crédit demandé ; références, historique de location et informations financières possibles"
     }
    ],
    "plus": [
@@ -91,9 +95,10 @@
    "ask": [
     "Quelles garanties sont acceptées sans historique de crédit au Canada ?",
     "Avec qui partage-t-on la laverie ?",
-    "Le studio est-il toujours libre au 1er janvier ?"
+    "Le studio est-il toujours libre au 1er janvier ?",
+    "Le bail est-il de six mois ou d'un an ?"
    ],
-   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/furnished-walkout-basement-studio-1225-jan-1/1747211114",
+   "url": "https://www.kijiji.ca/v-apartments-condos/ottawa/walkout-basement-studio-near-bayshore-1225/1748131898",
    "vu": "2026-12-24"
   },
   {
